@@ -5,6 +5,7 @@ is YOURS — and it is the real lesson of the week: an agent emits a sprawling l
 messages; an API promises one clean, validated object. You close that gap here.
 """
 
+import re
 from pathlib import Path
 
 from langchain_core.messages import HumanMessage
@@ -13,7 +14,7 @@ from langchain_core.runnables import Runnable
 from .graph import build_agent_graph
 from .index import build_retriever
 from .schemas import AskRequest, AskResponse, Source, TraceStep
-from .tools import build_web_search_tool, make_search_tool
+from .tools import build_web_search_tool, make_search_tool, SEARCH_TOOL_NAME
 
 
 def build_agent(corpus_path: Path, k: int = 3) -> Runnable:
@@ -73,4 +74,20 @@ def answer_question(request: AskRequest, agent: Runnable) -> AskResponse:
     live on `getattr(msg, "tool_calls", None)`. A ToolMessage carries `.name` and `.content`.
     Keep this function pure data-shaping — no model or retriever calls happen here.
     """
-    raise NotImplementedError("Write answer_question() in agent_app/service.py")
+    result = agent.invoke({"messages": [HumanMessage(content=request.question)]})
+    
+    used_retrieval, sources, trace = False, [], []
+    for msg in result["messages"]:
+        if getattr(msg, "tool_calls", None):
+            trace.append(TraceStep(node="agent", detail=f"name={msg.tool_calls[0]['name']}, args={msg.tool_calls[0]['args']}"))
+        elif getattr(msg, "type", None) == "tool":
+            if msg.name == SEARCH_TOOL_NAME:
+                used_retrieval = True
+                source_chunks = re.split(r"\n\n", msg.content)
+                for chunk in source_chunks:
+                    source = re.search(r"\[source chunk_id=(\d+) score=([\d.]+)\] ([\s\S]*)", chunk)
+                    sources.append(Source(chunk_id=int(source.group(1)), score=float(source.group(2)), preview=source.group(3)[:160]))
+            trace.append(TraceStep(node="tool", detail=msg.content))
+    
+    return AskResponse(answer=result["messages"][-1].content, used_retrieval=used_retrieval, sources=sources, trace=trace)
+    # raise NotImplementedError("Write answer_question() in agent_app/service.py")

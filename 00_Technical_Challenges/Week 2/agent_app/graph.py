@@ -9,22 +9,35 @@ the router (the one real decision in any agent) and the graph that wires it toge
 
 from typing import Annotated, Literal, TypedDict
 
-from langchain_core.messages import BaseMessage
+from langchain_core.messages import BaseMessage, SystemMessage
 from langchain_core.runnables import Runnable
 from langchain_core.tools import BaseTool
-from langgraph.graph.message import add_messages
+from langgraph.graph import END, START
+from langgraph.graph.message import StateGraph, add_messages
+from langchain_openai import ChatOpenAI
+from langgraph.prebuilt import ToolNode
 
 from .index import CHAT_MODEL
 
+# SYSTEM_PROMPT = (
+#     "You are a supportive wellness assistant with a health & wellness knowledge base.\n"
+#     "- For questions about health, fitness, nutrition, sleep, or stress, ALWAYS call the "
+#     "search_wellness_knowledge tool first and answer from what it returns.\n"
+#     "- If the knowledge base doesn't cover it, say so honestly rather than guessing. For current "
+#     "information it can't contain (recent research, today's conditions), use the web search tool "
+#     "if one is available.\n"
+#     "- For anything else, just answer directly.\n"
+#     "- Be encouraging, and remind users to consult a professional for medical concerns."
+# )
+
 SYSTEM_PROMPT = (
-    "You are a supportive wellness assistant with a health & wellness knowledge base.\n"
-    "- For questions about health, fitness, nutrition, sleep, or stress, ALWAYS call the "
-    "search_wellness_knowledge tool first and answer from what it returns.\n"
-    "- If the knowledge base doesn't cover it, say so honestly rather than guessing. For current "
-    "information it can't contain (recent research, today's conditions), use the web search tool "
-    "if one is available.\n"
-    "- For anything else, just answer directly.\n"
-    "- Be encouraging, and remind users to consult a professional for medical concerns."
+    "You are a historian of the history of Teyvat."
+    "For questions about the history of Teyvat, ALWAYS call the search_genshin_knowledge tool first and answer based on what it returns."
+    "If the question has nothing to do with the history of Teyvat, e.g. if it is about the history of Earth, kindly decline to answer."
+    "If the question is about Teyvat's history but you cannot find the relevant information in the knowledge base,"
+    "reply that you do not know since it is not in the context provided."
+    "Keep responses somewhat brief, but not so brief that you lose important information,"
+    "and as a historian you should maintain an air of erudition."
 )
 
 
@@ -43,7 +56,13 @@ def should_continue(state: AgentState) -> Literal["tools", "end"]:
     This function is the decision `create_agent` made for you in Session 3. Look at the last
     message in `state["messages"]` and check its `.tool_calls`.
     """
-    raise NotImplementedError("Write should_continue() in agent_app/graph.py")
+    last_message = state["messages"][-1]
+    
+    if getattr(last_message, "tool_calls", None):
+        return "tools"
+    else:
+        return "end"
+    # raise NotImplementedError("Write should_continue() in agent_app/graph.py")
 
 
 def build_agent_graph(tools: list[BaseTool]) -> Runnable:
@@ -75,4 +94,22 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
     Guardrail worth knowing: a compiled graph takes a `recursion_limit` at invoke time, so a
     confused loop stops instead of running forever. Bounding it cleanly is a Step 4 option.
     """
-    raise NotImplementedError("Write build_agent_graph() in agent_app/graph.py")
+    llm = ChatOpenAI(model=CHAT_MODEL, temperature=0)
+    llm_with_tools = llm.bind_tools(tools)
+
+    def agent_node(state: AgentState):
+        messages = [SystemMessage(content=SYSTEM_PROMPT)] + state["messages"]
+        response = llm_with_tools.invoke(messages)
+        return {"messages": [response]}
+
+    tool_node = ToolNode(tools)
+
+    workflow = StateGraph(AgentState)
+    workflow.add_node("agent", agent_node)
+    workflow.add_node("tools", tool_node)
+    workflow.add_edge(START, "agent")
+    workflow.add_conditional_edges("agent", should_continue, {"tools": "tools", "end": END})
+    workflow.add_edge("tools", "agent")
+
+    return workflow.compile()
+    # raise NotImplementedError("Write build_agent_graph() in agent_app/graph.py")

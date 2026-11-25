@@ -12,15 +12,24 @@ Task 4). Two differences here:
 
 from pathlib import Path
 
+from langchain_openai import OpenAIEmbeddings
+from langchain_qdrant import QdrantVectorStore
+from langchain_community.document_loaders import TextLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.retrievers import BaseRetriever
+from qdrant_client import QdrantClient
+from qdrant_client.http.models import Distance, VectorParams
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 QDRANT_PATH = Path(__file__).resolve().parent.parent / "qdrant_storage"  # on-disk, gitignored
+DEBUG_PATH = Path(__file__).resolve().parent.parent / "debug_output"  # for debugging purposes
 
 # gpt-5.4-mini: newest-gen, strong tool-calling, fast + cheap for repeated runs.
 # (gpt-5.6-luna/terra are reasoning-only and can't tool-call over chat completions.)
 CHAT_MODEL = "gpt-5.4-mini"
 EMBEDDING_MODEL = "text-embedding-3-small"
+
+COLLECTION_NAME = "genshin_timeline"
 
 
 def build_retriever(corpus_path: Path, k: int = 3) -> BaseRetriever:
@@ -55,4 +64,43 @@ def build_retriever(corpus_path: Path, k: int = 3) -> BaseRetriever:
     Hosted/shared instead? Run a Qdrant server and swap the client for
     `QdrantClient(url="http://localhost:6333")` — that's the multi-process production path.
     """
-    raise NotImplementedError("Write build_retriever() in agent_app/index.py")
+    # Load documents
+    loader = TextLoader("data/GenshinTimeline.txt")
+    documents = loader.load()
+
+    # Chunk documents
+    text_splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=100)
+    chunks = text_splitter.split_documents(documents)
+    for i, chunk in enumerate(chunks):
+        chunk.metadata["chunk_id"] = i
+
+    # DEBUG: Write to file
+    # DEBUG_PATH.mkdir(exist_ok=True)
+    # with open(DEBUG_PATH / "GenshinTimelineChunks.txt", "w", encoding="utf-8") as f:
+    #     for chunk in chunks:
+    #         f.write(f"[source chunk_id={chunk.metadata['chunk_id']}]\n{chunk.page_content}\n\n")
+
+    # Prepare chunk embedding
+    embedding_model = OpenAIEmbeddings(model=EMBEDDING_MODEL)
+    qdrant_client = QdrantClient(path=QDRANT_PATH)
+
+    # Check that qdrant file exists
+    if not qdrant_client.collection_exists(collection_name=COLLECTION_NAME):
+        embedding_dimension = len(embedding_model.embed_query("test"))
+        vector_config = VectorParams(size=embedding_dimension, distance=Distance.COSINE)
+        qdrant_client.create_collection(collection_name=COLLECTION_NAME, vectors_config=vector_config)
+    
+    vector_store = QdrantVectorStore(
+        client=qdrant_client,
+        collection_name=COLLECTION_NAME,
+        embedding=embedding_model
+    )
+
+    # Check that qdrant file contains embeddings
+    if qdrant_client.count(collection_name=COLLECTION_NAME).count == 0:
+        vector_store.add_documents(chunks)
+        print(f"Embedded and stored {len(chunks)} chunks in {COLLECTION_NAME}.")
+    else:
+        print(f"Loaded {COLLECTION_NAME} from disk; embedding skipped.")
+
+    return vector_store.as_retriever(search_kwargs={"k": k})

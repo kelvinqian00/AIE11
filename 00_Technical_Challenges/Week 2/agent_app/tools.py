@@ -20,7 +20,7 @@ SOURCE_LINE = "[source chunk_id={chunk_id} score={score:.3f}]"
 # The name your search tool must carry. `answer_question` keys `used_retrieval` and `sources`
 # off this exact name, so give the inner @tool function in make_search_tool() this name.
 WELLNESS_SEARCH_TOOL_NAME = "search_wellness_knowledge"
-
+SEARCH_TOOL_NAME = "search_genshin_tool"
 
 def build_web_search_tool() -> BaseTool | None:
     """A second source: live web search via Tavily. WRITTEN FOR YOU — this is not a stub.
@@ -73,4 +73,22 @@ def make_search_tool(retriever: BaseRetriever) -> BaseTool:
     Hint: define an inner `@tool`-decorated function and `return` it. The decorator turns a
     function into a tool; closing over `retriever` is what lets the tool reach your index.
     """
-    raise NotImplementedError("Write make_search_tool() in agent_app/tools.py")
+    PLACEHOLDER_SIM_SCORE = 0.0
+    @tool
+    def search_genshin_tool(query: str) -> str:
+        """This is a tool for searching the Genshin Timeline knowledge base.
+            
+        Args:
+            query: What to look up in the Genshin Timeline.
+        
+        Returns:
+            The retrieved chunks, annotated with their chunk ID and similarity search score,
+            or \"NO CHUNKS FOUND.\" if no chunks can be retrieved.
+        """
+        chunks = retriever.invoke(query)
+        if not chunks:
+            return "NO CHUNKS FOUND."
+        else:
+            return "\n\n".join([SOURCE_LINE.format(chunk_id=chunk.metadata['chunk_id'], score=PLACEHOLDER_SIM_SCORE) + " " + chunk.page_content for chunk in chunks])
+
+    return search_genshin_tool
