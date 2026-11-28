@@ -80,3 +80,8 @@ def ask(request: AskRequest) -> AskResponse:
 def frontend() -> FileResponse:
     """Serve the starter page. Students: replace frontend/index.html with your own UI."""
     return FileResponse(FRONTEND_DIR / "index.html")
+
+@app.get("/static/background")
+def frontend_static() -> FileResponse:
+    """Serve the static files for the frontend."""
+    return FileResponse(FRONTEND_DIR / "Genshin_Background.jpeg")
