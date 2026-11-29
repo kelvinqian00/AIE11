@@ -15,7 +15,7 @@ from pathlib import Path
 from langchain_openai import OpenAIEmbeddings
 from langchain_qdrant import QdrantVectorStore
 from langchain_community.document_loaders import TextLoader
-from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharacterTextSplitter
 from langchain_core.retrievers import BaseRetriever
 from qdrant_client import QdrantClient
 from qdrant_client.http.models import Distance, VectorParams
@@ -30,6 +30,30 @@ CHAT_MODEL = "gpt-5.4-mini"
 EMBEDDING_MODEL = "text-embedding-3-small"
 
 COLLECTION_NAME = "genshin_timeline"
+
+
+def character_chunk(documents):
+    """Basic chunking on characters like \n and whitespace."""
+    text_splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=100)
+    return text_splitter.split_documents(documents)
+
+
+def semantic_chunk(documents):
+    """Chunk based on Markdown metadata headers (which I manually annotated the corpus with).
+    Only support `documents` lists with a single document in it."""
+    corpus = documents[0].page_content
+
+    # Split by era and nation
+    headers = [
+        ("##", "era"),
+        ("###", "nation"),
+        ("####", "subarea"),
+    ]
+    section_splitter = MarkdownHeaderTextSplitter(
+        headers_to_split_on=headers,
+        strip_headers=False
+    )
+    return section_splitter.split_text(corpus)
 
 
 def build_retriever(corpus_path: Path, k: int = 3) -> BaseRetriever:
@@ -65,12 +89,13 @@ def build_retriever(corpus_path: Path, k: int = 3) -> BaseRetriever:
     `QdrantClient(url="http://localhost:6333")` — that's the multi-process production path.
     """
     # Load documents
-    loader = TextLoader("data/GenshinTimeline.txt")
+    loader = TextLoader(corpus_path)
     documents = loader.load()
 
     # Chunk documents
-    text_splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=100)
-    chunks = text_splitter.split_documents(documents)
+    chunks = semantic_chunk(documents)
+    chunks = character_chunk(chunks)
+
     for i, chunk in enumerate(chunks):
         chunk.metadata["chunk_id"] = i
 

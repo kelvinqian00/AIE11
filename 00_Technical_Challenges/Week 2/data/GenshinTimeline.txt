@@ -1,4 +1,4 @@
-Old World
+## Old World
 All elemental beings come from the Light Realm, also known as the Vishap Realm. Dragons and Vishaps are the dominant species, led by the Seven Sovereigns under Nibelung.
 Each of the Seven Sovereigns holds one of the seven elemental Authorities, and they are the strongest dragon of their respective element. The world is divided among them, and their respective land is attuned to their elemental affinity.
 Anacharsis, a voyager who traverses the sea of stars and meditated for ten millennia, sensed Nibelung's presence on Teyvat. She tells him that the world will be destroyed and urged him to leave with her. However, he refused to abandon his people, and instead attempts to lead the dragons to the stars, leading them to develop advanced space technology.
@@ -8,13 +8,13 @@ Nibelung leaves Teyvat and puts the three Moon Goddesses in charge of governing 
 While exploring the Frost Moon, dragon pioneers receive a signal from a faraway civilization, originally thought to be a message sent back by Nibelung. The Eye of Ibni-Belum is constructed to recapture the signal.
 Years later, the signal appears again and its coordinates can be located. Ungien boards the Moongazer and sets out to find the signals source. When returning, he is found to be fusing with an unknown alien creature and is able to transmit an alien civilizations warning about darkness spreading across the cosmos
 Project Moongazer is launched, intending to send similar messages to other civilizations. Research begins on a technology to cloak Teyvat from the universe.
-Sumeru
+### Sumeru
 Apep is the Dendro Dragon Sovereign. She resides in Sumeru, where she rules the land and nurtures some of the most ancient and primordial beings, known simply as Dendro Lifeforms.
 The Irminsul grew as the first fern to sprout within the lush verdant world of Apep’s court, stretching freely toward the sky.
-Fontaine
+### Fontaine
 During the Seven Sovereigns' era, the Primordial Sea was located on the surface of the world. Most of Teyvat's lifeforms originate from the Primordial Sea due to its unique properties.
 The Hydro Dragon Sovereign is said to be the "beating heart" that ruled the Primordial Sea, and could be considered the original "God of Life," as all life on the planet can trace its origins back to the Primordial Sea. Because of this, it is sometimes referred to as "birthing waters" or "amniotic fluid." Life within the Primordial Sea was a collective rather than made up of individuals.
-Natlan
+### Natlan
 Xiuhcoatl is born from the primal flame as the Pyro Dragon Sovereign. On the very same day, he splits off a portion of the primal flame and uses it to give birth to his younger brother Kukulkan.
 Xiuhcoatl carves out a space inside of the Great Volcano of Tollan, leading to the establishment of the Sacred City of Tollan.
 Xiuhcoatl creates a group of artificial intelligences called the Thirteen Sovereign Lords, and tasks them with governing Natlantea.
@@ -30,15 +30,15 @@ Lusalim surrenders the results of his research on cloaking technology to the Hea
 40 years after the Heavenly Principles appears — The Heavenly Principles and their Shades emerge victorious over the Seven Sovereigns, and the world falls under the control of the heavens while the Sovereigns' subjects escape to the oceans. The Heavenly Principles begins creating heaven and earth for the sake of humanity and their creations soon after.
 This leads to the existence of the Human Realm created by the Heavenly Principles.
 The Heavenly Principles assumes control over the three moons.
-Sumeru
+### Sumeru
 Apep's Dendro Authority is stolen by the Heavenly Principles.
 The Irminsul was usurped and refashioned by the Heavenly Principles, transforming into a device meant to record and preserve all information within Teyvat, determine the world’s fate, and maintain the cycle of erosion.
-Fontaine
+### Fontaine
 The Hydro Dragon's Hydro Authority is stolen by the Heavenly Principles.
-Natlan
+### Natlan
 Xiuhcoatl's Pyro Authority is stolen by the Heavenly Principles and he is left frozen in lava, falling into a state of false death.
 At some point, the Silver Prince Kukulkan assumes the position of Regent over the dragon civilization in Natlantea during Xiuhcoatl's absence.
-Unified Civilization
+## Unified Civilization
 All events take place at an unknown time in the past but allegedly Morax's birth, which was over 6,000 years ago.
 
 400 years after the Heavenly Principles appeared — The Heavenly Principles finished preparing the world for humanity's arrival. They and Naberius created all animal life, and humanity creates a covenant with the Heavenly Principles. The Heavenly Principles creates a "sacred plan" for humanity, an era referred to as the "Ark's Opening." Humanity tends to the land, which flourishes, leading to a period known to the Enkanomiyans as the "Year of Jubilee."
@@ -50,7 +50,7 @@ To receive answers from Celestia, the people appointed chief priests who, wearin
 Eventually, humanity grew prideful and ambitious and challenged the gods' authority. They sought to take the heavens for themselves and control their destinies, which angered Celestia and the heavenly envoys.
 The Three Moons reside in the Lunar Palace, changing places three times a month to ride around the heavens in a silver carriage.[Translation Note 1]
 Around this time existed the Angels, a race with beautiful, humanoid forms and great wisdom. They dwelled across the world and were tasked with guiding humanity. They built a large and prosperous civilization across the world and erected large palaces.
-Mondstadt
+### Mondstadt
 The civilization of Arcadia was established in the vast oak forests of Mondstadt as part of Teyvat's unified civilization.
 The city-state of Elysium is established in Windrest Peak, under the control of the Gunnhildr Clan.
 The people of Arcadia built the Temple of Space, dedicated to Asmoday, and the Thousand Winds Temple, dedicated to Istaroth.
@@ -61,22 +61,22 @@ Starsilver is an ore that is native to Vindagnyr, as the Snow-Tombed Starsilver 
 The civilization has a large white tree of great significance, and the princess is born under this tree. Her mother, the priestess, passes her blessings on to the princess, which include the ability to foresee events in the future.
 At some point later, the princess has a dream of Durin spreading poison upon the land. The people fear that this prophecy is a curse upon them.
 For some unknown amount of time, Celestia is moored above the mountain of Vindagnyr.
-Liyue
+### Liyue
 The civilization of Lang-Gan is established in the area that is now The Chasm as part of the unified civilization of Teyvat. Zibai served as Celestia's divine envoy to Lang-Gan.[Assumption 1]
-Inazuma
+### Inazuma
 400 years after the Heavenly Principles appeared ― The region of Enkanomiya was part of the single, unified human civilization which spanned the whole world.
 In what is now Tsurumi Island, there once existed a civilization connected to Celestia that worshipped the Three Moons.[Assumption 2]
 In the area that is now north of Mt. Yougou, Narukami Island, a kingdom built on sand had a foolish ruler who wanted to build a high garden in honor of the white tree.
 A giant and powerful Electro eagle, known as the Thunderbird, is born and receives her true name from "her," which she later forgets, along with the name she was given.
-Fontaine
+### Fontaine
 Towards the end of the "first era" — likely the era established after the Heavenly Principles's rise to power — humanity begins to covet things that belongs to Celestia and attempt to break away from their fates.
 The people are eventually punished by having their cities destroyed by tsunamis and then buried underwater after 100 days of rainfall, which "drowned all sin and arrogation" and forces humanity to rebuild civilization all over again.
 Sybilla, a divine envoy tasked with guarding an Irminsul tree, remains as the sole survivor of the flood.
-Snezhnaya
+### Snezhnaya
 >6,000 years ago — The Golden City of Hyperborea is established.
 >6,000 years ago — Saarelainen arrives from the sea of stars and lands in ancient Snezhnaya.
 >6,000 years ago — Anastasya and Saarelainen create the Khaenrian bloodline.
-War of Funerary Flame
+## War of Funerary Flame
 Anacharsis returns to Teyvat only to find Nibelung missing, with the Heavenly Principles now in control of the world. Anacharsis decides to cast her consciousness into the body of a boy in Hyperborea. Koitar falls in love with Anacharsis, and together they pledge an oath of union to rebel against the Heavenly Principles.
 This meeting is witnessed by the Three Moons.
 Nibelung discovers Abyssal power and brings it to Teyvat, and begins a battle against the Heavenly Principles that becomes known as the War of Funerary Flame.
@@ -97,13 +97,13 @@ The princess gives the outlander Imunlaukr the Snow-Tombed Starsilver greatsword
 While the princess works on a fresco, her father, the priest, climbs the mountain in search of guidance as the trees begin to wither. He hopes that her third painting will depict the melting of the snow, but she is ultimately unable to complete it. The princess then takes the most complete branch and attempts to graft it onto another tree. However, the branch withers, and she dies beside it.
 Imunlaukr returns, finding everyone dead. Greatly aggrieved and disillusioned, he left his greatsword between the frescoes and descended the mountain. Consumed by confusion and folly, he sought a land filled with war and strife he could lose himself in battle.
 He shattered snow-covered mountains with his spear and brought ruin to three thriving kingdoms, leaving vast lands desolate and countless survivors wandering the wastes. The survivors of the ruined lands subsequently regarded Imunlaukr as the sworn enemy of their fallen peoples and hunted him relentlessly. For the warrior who had claimed a craving to entertain the gods with strains of strife and blood, this was the moment he finally ceased longing for salvation and turned away from the life of a warrior forever.
-Liyue
+### Liyue
 >6000 years ago — Morax, a god with dominion over Geo, appeared. He befriended Zibai and taught her Tri-Factor Excision, a technique for severing the Three Deadly Selves, but she was unable to do so until much later on.
 ~6000 years ago, while Morax was young — After the destruction of the Eternal and Iridescent Moons, the Heavenly Principles casts down a Celestial Nail on Lang-Gan for the purpose of cleansing Abyssal corruption. Zibai, unwilling to leave her people to die, intervenes to temporarily stop the Nail, allowing the inhabitants of Lang-Gan to escape. Zibai dies from her attempt to stop the Nail and Lang-Gan is ultimately destroyed; however, Istaroth manages to preserve her soul by freezing her in the moment of her death and imbuing the fragments of her shattered soul into her Three Deadly Selves she had severed.
 The impact of the Celestial Nail leads to the creation of The Chasm, with the remains of the Nail remaining deep underground as the Spiritstone.
 In alternate existence of the event, the creation of The Chasm is instead ascribed to the fall of the Solar Chariot. The veracity of the Solar Chariot's existence or the details of its relation to the Celestial Nail is unknown.
 The inhabitants of Lang-Gan move to Chenyu Vale.
-Inazuma
+### Inazuma
 The war of funerary flame ravages the heavens and earth. The Three Moons were slain, and the destruction of the Eternal Moon, plunged the world into chaos; the tides rose, and a great flood swept across Inazuma, leaving only a few islands behind. These islands are likely Narukami Island, Kannazuka, Yashiori Island, Seirai Island, and Tsurumi Island.
 The vast majority of Watatsumi Island was created by Orobashi towards the end of the Archon War, and therefore does not exist yet.
 The Violet Court, an altar built in honor of the Sacred Sakura, was separated from the rest of the islands.
@@ -114,22 +114,22 @@ Enkanomiya
 Enkanomiya falls into the depths of the ocean and is severed from the surface world.
 Its people prayed to the Heavenly Principles and their Four Shades, but their pleas went unanswered.
 The people of Enkanomiya clash with the Dragonheir of the Depths, vishaps who fled into the ocean depths after the Heavenly Principles defeated the Seven Sovereigns of the old world. Because there was no light in the ocean depths, the vishaps had a great advantage.
-Sumeru
+### Sumeru
 Apep joins Nibelung in the war of funerary flame against the Heavenly Principles.
 Nabu Malikata survives the downfall of the Angel race.
 ~6000 years ago ― The Great Red Sand was created by the first Celestial Nail, which fell upon Sumeru and buried the rainforest beneath the sands.
 The Ancient City of Ys is destroyed.
-Fontaine
+### Fontaine
 Sometime following its defeat, the original Hydro Dragon withers away.[Assumption 3]
 According to the Oceanids, Egeria is created as the Primordial Sea's new heart by Naberius the Ruler of Life. Despite being created by a "ruler of humans," Egeria is created entirely from material originating from Teyvat.
 No new Hydro Dragon can be born so long as Egeria resides within the Primordial Sea.
-Natlan
+### Natlan
 The war of funerary flame ravages Natlan and damages Natlan's Ley Lines.
 Xiuhcoatl is awoken upon Nibelung's return to Teyvat.
 Kukulkan and the Thirteen Sovereign Lords attempt to replicate the miracle of moon forging and reach the worlds beyond Teyvat. However, they are stopped by Xiuhcoatl after he awakes from his feigned death.
 ~6000 years ago ― Yohualtecuhtin, Lord of the Night, reconstructs Natlan's Ley Lines in the form of the Night Kingdom under the guidance of Ronova.
 ~6000 years ago ― A Celestial Nail falls down into the Night Kingdom.
-Snezhnaya
+### Snezhnaya
 As per her agreement with Nibelung, Anacharsis casts her consciousness into Teyvat once more, only to find the dragons' power supplanted by the Heavenly Principles. Unwilling to disturb the new rulers, she takes possession of the body of a boy in Hyperborea in order to observe humanity up close.
 At some point, the people of Hyperborea anger the angels by "questioning the progress of knowledge." As the priests argue about how to quell their wrath, Anacharsis joins the conversation and goes even further, questioning the very laws of Teyvat itself. Exasperated, the chief priest sends him to Irminsul to plead his case before the first angel, Koitar.
 Anacharsis tells Koitar of his identity as an interstellar voyager, shocking her with the revelation of a life beyond the Heavenly Principles' rule. In return, she reveals the secrets of Teyvat's creation, and the two become lovers, resolving to oppose the gods together. This "betrayal" is quietly observed by the Moon Goddesses, who begin to nurse "a longing still more audacious."
@@ -139,15 +139,15 @@ Due to the nature of its origin, the power of Three Moons (later known as kuuvah
 ~6,000 years ago ― Thirty years after Koitar and Anacharsis meet, the Golden City of Hyperborea is destroyed by a Celestial Nail.
 Only the then-goddess of the Frost Moon, Canon, takes pity on the scattered survivors. She guides them to Nod-Krai, where they establish a new home on Hiisi Island and name themselves the "Frostmoon Scions" in her honor.
 The Frostmoon Scions continue to hold on to their faith long after Huurrekuutar's death, believing that she would eventually be reborn among them. To this end, they begin a long-term eugenics project to maintain a pure bloodline that would one day produce this "sacred heir."
-Interim Period
+## Interim Period
 While not formally established as its own period in time, Liyue lore indicates there was a stretch of peacetime between the Great War of Vengeance and the Archon War.
 
-Mondstadt
+### Mondstadt
 Old Mondstadt
 ? years ago ― At some point, Boreas, Wolf of the North, arrived in Mondstadt from Nod-Krai with the intention of bringing prosperity to its people.
 ? years ago ― The region of Mondstadt is filled with blizzards, turning it into an inhospitable wasteland. It is caused by Boreas, although whether it was intentional or not is somewhat ambiguous.[Translation Note 2] To protect his city from the blizzards, Decarabian creates a storm wall around it.
-Liyue
-Guili Assembly
+### Liyue
+#### Guili Assembly
 See also: Guili Assembly
 Note: The two main sources of information about the Guili Assembly, Stone Tablet Compilations: Vol. I and the World Quest Treasure Lost, Treasure Found, currently contradict each other on whether Guizhong or Morax descended on the land first and which one moved to the area afterwards. Because Stone Tablet Compilations has more information corroborated by other in-game sources, the wiki will assume it has the correct version.
 
@@ -159,7 +159,7 @@ Guizhong establishes four commandments to guide her people:
 "Fortify the bones, that movement be supple when the time comes."
 "Virtue grows tall like a tree, though there be shade it will flourish forever."
 Guizhong and Cloud Retainer, among other adepti, create the Guizhong Ballistas to defend the Guili Assembly from external threats.
-Lisha Civilizations
+#### Lisha Civilizations
 Note: It is unknown whether the Sea God truly existed or whether he had any link to the Lisha region, but his story and the legends regarding Lisha seem to have some relation.
 
 ? years ago — Early civilizations in the Lisha region of Liyue are established at Dunyu Ruins, Lingju Pass, Qingxu Pool. At some point either before or during the Archon War, the civilizations at Lingju Pass and Qingxu Pool were destroyed and submerged underwater, only reemerging after the end of the Archon War.
@@ -168,19 +168,19 @@ What [Soraya] told me was that these ruins were left behind by an evil god, whos
 ? years ago — The Sea God gives his people a year without storms and tsunamis in exchange for a human bride. After many generations, one such bride — whom he had permitted to return to the surface world — caused the destruction of her village after she asked for the Sea God's aid when her daughter was to be taken away from her to be offered as his bride.
 "The Sea God looked majestic indeed as he sat center stage in his giant clam, holding in his hands the reins of two sea serpents. They stood as imposing as Mt. Tianheng before the royal carriage as their master accepted the gifts of pearls from the village elders and welcomed his new bride aboard the carriage. In return, the village would receive the Sea God's blessing: a year free from tempests and tsunamis."
 [...] The Sea God responded to the call, rising up from the billowing waves to greet the village. But his embrace was a tidal wave that engulfed the village, and took the villagers and elders in their sleep.
-Chenyu Vale
+#### Chenyu Vale
 The surviving inhabitants of Lang-Gan relocate to Chenyu Vale.
-Other Regions of Liyue
+#### Other Regions of Liyue
 ? years ago — Havria, the God of Salt, establishes her domain in Liyue; the original expanse of her territory is unknown, but it included Sal Terrae. She was known for being gentle and kind-hearted, but weak. It is theorized that Liyue's flower ball wedding tradition may have derived from Havria's act of handing out bunches of flowers to her followers.
 ? years ago — The village at Wuwang Hill is established. It would exist in relative peace until some time after Liyue Harbor was established, after which the bewitching song of a whale-like sea monster (potentially the Oceanid Rhodeia of Loch, considering the monster's physical description and current location) led all the youths of the village to their doom, and its elders died with no one to carry on the village.
-Sumeru
+### Sumeru
 According to legend, King Deshret was a "son of the sky," but he was born after the fall of the Seelie and the Three Moons and only learned of their stories from an unspecified woman (likely Nabu Malikata or Greater Lord Rukkhadevata).[Lore Discrepancy 1]
-Fontaine
+### Fontaine
 According to legend, the first Oceanid is born after Egeria sheds the "first tear," which later gives birth to all other Oceanids. Egeria bestows a task to the Oceanids "to seek an understanding of the diverse array of species and to love every creature."
 To fulfill Egeria's desire to connect everyone in the world, the Oceanids disperse across the waters of Teyvat to act as "spies." However, Rhodeia of Loch denies any ulterior motive on Egeria's part.
 Some Oceanids soon desire to live on the surface, having seen and envied human life. Not wanting to refuse her followers, Egeria decides to fulfill their request by taking water from the Primordial Sea and pouring it into the Oceanids' "blood" vessels, thus creating humanoid forms for them to walk on land.
 Celestia deems Egeria's "act of life" a sin and sentences her to be sealed for her crimes. At some point, Fontainians learn of a prophecy claiming that water levels would rise and eventually, the people of Fontaine will be dissolved in order to wash their sins, reverting into what they once were.
-Archon War
+## Archon War
 6000–2000 years ago
 
 Note: The term "Archon War" is a catch-all term for the various, scattered conflicts across Teyvat to determine who would become one of The Seven, which arose as a result of the creation of the Gnoses. Due to the timeline's ambiguity, this section also includes events after the Celestial Nails were cast down.
@@ -188,7 +188,7 @@ Note: The term "Archon War" is a catch-all term for the various, scattered confl
 ~6000 years ago — Seven divine seats in Celestia open up, causing the gods to become embroiled in a bitter struggle for supremacy.
 Many gods fought for the sake of their ideals for a prosperous humanity. "That which lurks within and animates this relic are the divine remains of lamenting gods. They are unrealized ideals, designs for a prosperous humanity that could never be."
 During the Archon War, the infighting amongst gods was but one cause of conflict in Teyvat; other creatures and entities also sought to expand their domains, taking advantage of the chaos to encroach on the continent.
-Mondstadt
+### Mondstadt
 The Age of Kings
 See also: Decarabian's Mondstadt
 ?–2600 years ago
@@ -211,9 +211,9 @@ The Lawrence Clan, led by Venerare.
 Afterwards, the Thousand Winds Temple was rebuilt to worship both Barbatos and Istaroth until she was eventually forgotten for unknown reasons.
 ? years ago, after the establishment of Mondstadt ― Seeing that his people had enough wisdom and strength to live on their own, Barbatos departs so he would not be able to become a tyrant.
 The Windblume Festival is established in memory of those who fought for freedom during Decarabian's reign. The codeword Windblume became conflated with literal flowers, while the festival became one about finding love.
-Haar Islands (Golden Apple Archipelago)
+#### Haar Islands (Golden Apple Archipelago)
 <2600 years ago ― Minacious Isle travels from Mondstadt to Haar Islands, having been broken off of a mountain and turned upside down after Barbatos terraforms Mondstadt. With it comes a Seelie.
-Liyue
+### Liyue
 The Fall of the Guili Assembly
 ~4000 years ago — Xiao, whose true name is yet unknown, is born. An evil god discovers his weakness, using it to enslave him and force him to perform cruel and violent acts. During one battle in the Archon War, the two ran afoul of Morax, who defeats the evil god and liberates the enslaved adeptus, bestowing the name "Xiao" onto him for his protection. Xiao afterwards becomes one of the Yakshas to repay his debt to Morax, and in this role is known by the Yaksha call sign "Alatus."
 3700 years ago — One particular battle occurs in the Guili Assembly — despite being a nation protected by Morax, Guizhong, and the adepti, it ravages Guili Plains and causes landslides that transform Dihua Marsh from a fertile islet into a swamp. Guizhong is also slain in the process. The exact cause of its destruction is unknown and many theories exist among Liyue folklore.
@@ -244,14 +244,14 @@ The five strongest Yakshas were Bosacius, Bonanus, Menogias, Indarias, and Alatu
 ? years ago — An unknown doctor takes the frontline in eradicating the karmic disease caused by the corpses of the malevolent gods whom the Yakshas had slain. The negative karma had become a pestilence that spread across Liyue. The bodies of the infected humans only furthered its spread, "as the dead were a breeding ground for the disease". The Rite of Homa prevented further spread by cremating corpses which, eventually, caused the epidemic to come to an end. Furthermore, the pioneers of this practice were the founders of what is now known as Wangsheng Funeral Parlor. The practice and parlor have been passed down from generation to generation. The quote of the family is "only an unbound flame can purify this world."
 The rite conducted by the staff clears the corpses of traces of evil karma so they are able to free themselves and carry on to the afterlife. Their spirits take the form of an ashen butterfly. The doctors (who eventually became the directors of Wangsheng) have never had any regrets due to their altruistic lifestyle, and as such pass on without regrets, also in the form of a fiery butterfly.
 >2000 years ago[Assumption 8] — After suppressing all other gods in his region, Morax becomes the Geo Archon, restoring peace to the land now known as Liyue.
-Inazuma
+### Inazuma
 During the Archon War, Ei conquered many youkai races, and the youkai under her banner used their powers to help humans seek refuge in the mountains and build a city by the sea, thus marking the beginning of Inazuma.
 >2000 years ago ― Ei slays all the gods she defeated and unified all the tribes, bringing all of Inazuma's islands under her rule.
 Ei, although the stronger fighter, believed Makoto to be better-suited for the role of Archon and sacrifices her body so Makoto can ascend to Celestia. Makoto becomes the first Electro Archon, the God of Eternity[Lore Discrepancy 2]
 Makoto uses her new powers to recall Ei's divine will and reforge her body. Ei becomes her kagemusha (body double), and most people in Teyvat gain the impression that there was only one god, Baal (also referred to as the Narukami Ogosho, Raiden Shogun).
-Tsurumi Island
+#### Tsurumi Island
 ? years ago ― The inhabitants of the island began gathering the Thunderbird’s shed feathers and worshipping her, though she paid them little mind. The people learned to use the Maushiro to locate one another amidst the fog, and they both feared and revered the bird. However, the Thunderbird gave them no heed, seeing them as no different from other animals.
-Enkanomiya
+#### Enkanomiya
 ~6,000 years ago ― The seal isolating Enkanomiya weakened, allowing the arrival of Orobashi, a god fleeing from the Archon War after being defeated and abandoning his people, committing a grave sin in the process.
 It was revealed that since Orobashi had contacted with the people of Enkanomiya, both Orobashi and Watatsumi as a whole were found guilty of four counts of profanity and eight counts of deceiving living souls. Orobashi was allowed to take all of their transgressions on itself and sacrifice itself so its people would be spared and taken under the rule of Celestia once again.
 *Orobashi was found by a child in The Serpent's Bowels, who begged him to become his god. Orobashi accepted, overthrew the Sunchild's reign, freed his people, protected them from dragons, and prepared them to return to the surface by divine decree. After which he became known as "Orobashi no Mikoto" and the "Watatsumi Omikami" (Great God of the Oceans).
@@ -259,12 +259,12 @@ Orobashi supposedly stayed with the people for a while before leading them back 
 The Divine Priestess was chosen among the sea-daughters who collected pearls, and was likely the origin of the Sangonomiya Clan. Other clans like the Yuna Clan also originated from Enkanomiya.
 Orobashi had its people adapted to Narukami Island's language and culture to be prepared for a new life above the sea.
 On the last day of Enkanomiya before the people relocated above the sea, envoys from Khaenri'ah along with a Ruin Guard came and stole the book Before Sun and Moon, a book that Orobashi personally placed a ban. Antei fought them and prevented the loss of the book, but was also critical injured.
-Watatsumi Island
+#### Watatsumi Island
 Orobashi creates Watatsumi Island out of the coral that grew from its body, allowing them to live above the surface once more as part of the Inazuma archipelago. For years, they lived peacefully, respecting the border with the Shogunate.
 Orobashi's people call this land Sangonomiya, and themselves the Sangonomiya Clan. They begin calling Byakuyakoku, "Enkanomiya," to contrast it with Sangonomiya.
 During this brief period of peace, Ei, Makoto, Kitsune Saiguu, Mikoshi Chiyo, and Sasayuri would occasionally gather for picnics and celebrations before the throne.
 The legendary tanuki Tsukumo embarked on his famous journey through eighteen sites of Inazuma, one of which was Watatsumi Island, where he took the form of Akuou.
-Yashiori Island
+#### Yashiori Island
 >2,000 years ago — After years of famine, Orobashi’s people urged him to invade the fertile Yashiori Island. Though he refused at first, fearing Narukami’s power, he eventually yielded to their pleas and suffering, seeing it as a way to fulfill his sentence.
 The forces of Watatsumi, led by Orobashi, Akuou, and the twin generals Mouun and Ayame, invaded the island and took control of the ancient city Mumei, with Akuou becoming its vassal ruler.
 When news reached Narukami Island, war erupted between Watatsumi and the Shogunate, led by Ei.
@@ -275,20 +275,20 @@ From Orobashi’s resentment was born the Tatarigami, so Ei created wards called
 After Orobashi’s death on Yashiori Island, the Jakotsu Mine was established to extract Crystal Marrow from his remains.
 Around the same time, the Mikage Furnace in Kannazuka was built, using Crystal Marrow to produce Jade Steel.
 With the Shogunate’s victory, Watatsumi Island came under the dominion of the Electro Archon. Ei allowed its people to continue worshiping their god, marking the end of the Archon War in Inazuma.
-Sumeru
+### Sumeru
 Nabu Malikata is cast away from Celestia and descends upon Sumeru. While walking in the desert for seventy-two nights, she creates the Jinn and enlightens them, becoming her faithful servants and most intelligent creation.
 Nabu Malikata, Greater Lord Rukkhadevata, and King Deshret befriend each other and become known as the three God-Kings of Sumeru.
 At some point in time, Nabu Malikata foresaw the coming of the cataclysm. She creates a shard of Khvarena and leaves it in the care of Greater Lord Rukkhadevata.
 Rukkhadevata would turn the shard into the divine bird Simurgh. She charged Simurgh with "the guardianship of the border between new birth and death".
 King Deshret defeated many gods, including Heryshaf, Sobek, and Thoth, who submitted to him and entered his service as part of the Seven Pillars. Meanwhile, gods unwilling to serve him, such as Remus, chose to abandon Sumeru and follow the path of wandering.
-Ay-Khanoum
+#### Ay-Khanoum
 Nabu Malikata and King Deshret build Ay-Khanoum, the "City of Amphitheaters," for the Jinn. Its name means "City of the Moon Maiden" in the Jinn's ancient language.
 According to some legends, King Deshret captured the Jinn in magic bottles marked by his seal, although the Jinn were also his willing servants in his cause of conquering the world and created the entrance to the Mausoleum of King Deshret for him. The reality of those described events remains dubious.[Lore Discrepancy 3]
 Nabu Malikata is burned to ashes in the "flames of wrath" for sharing Celestia's secrets with King Deshret, and the city of Ay-Khanoum gets presumably engulfed by a sandstorm and later abandoned.
 Nabu Malikata desired a "spectacular death" so that the bitterness of her death would preserve her legacy forever. King Deshret, who was enamored with her, never realized this, sending him into an obsessive spiral over the shared vision the three God-Kings once had.
 The "promised land of 'Valivija'" is buried by the desert sands, which may correspond with Ay-Khanoum.
 Following the death of Nabu Malikata, King Deshret and Greater Lord Rukkhadevata parted ways to create their own civilizations.[Lore Discrepancy 4]
-Dharma Forest
+#### Dharma Forest
 Note: Events in this section are currently assumed to be concurrent with King Deshret's Civilization and Gurabad.
 
 After separating from King Deshret, Greater Lord Rukkhadevata comes to the East of the Great Red Sand and creates the Varuna Contraption that terraforms part of desert into a rainforest.
@@ -298,7 +298,7 @@ Cinnamon becomes the squire of Viaghara and first maiden to follow in the footst
 With the help of her followers, who would go on to establish the Amurta Darshan of Sumeru Akademiya, Rukkhadevata developed a flourishing rainforest. Sumeru City was built on the Divine Tree, a particularly massive tree located in Sumeru's forest region, and the sages of Sumeru Akademiya assisted Rukkhadevata in managing the nation's affairs.
 Rukkhadevata also created the Aranara, small plantlike creatures with the ability to control dreams.
 Thousands of years ago ― Rukkhadevata briefly returns to the desert to help rescue King Deshret's people from the effects of forbidden knowledge, and creates the Akasha System to help combat it by uniting the people's wisdom. However, the endeavour exhausts much of her strength and shrinks her into the stature of a child.
-King Deshret's Civilization
+#### King Deshret's Civilization
 While Rukkhadevata creates a rainforest in a corner of the desert, Deshret continues ruling over the Great Red Sand.
 Gurabad
 The vassal city-state of Gurabad rises after the death of Nabu Malikata, during what is known as the vassal states era.[Lore Discrepancy 5]
@@ -316,14 +316,14 @@ Gurabad's nobles blamed the kingdom's dire situation solely on the rebellions, l
 After several revolts ultimately transforming into a large uprising during Gurabad's later years and decline in power, Shiruyeh's rebellion comes out successful in the overreaching conflict. Shorty after however, Liloupar uses the power of the "dark abyss," destroying most of the city with its king transformed into a dark monster.[Lore Discrepancy 6]
 When King Deshret returned to Gurabad and learned of what Liloupar had done, he punished her by splitting her soul into seven fragments and scattered them across the Desert of Hadramaveth, each guarded by a sage.
 Shirin and Shiruyeh fell alongside the city into an abyss, where they still dwell according to Liloupar. In the culture of the Eremites, the name "Shiruyeh" came to be associated with cowardice and traitors, and both him and his mother Shirin are usually regarded as the main reason for as to why Gurabad fell.
-Forbidden Knowledge outbreak
+#### Forbidden Knowledge outbreak
 Thousands of years ago ― King Deshret eventually succumbs to the "poison" of forbidden knowledge.[Lore Discrepancy 7]
 The forbidden knowledge brings calamities upon Sumeru. "People's minds were filled with crazed whispers, dark gray scales spread across their bodies, even the land was stripped of its vigor."
 King Deshret asks Greater Lord Rukkhadevata for help, for the sake of their mutual friend. The Lord of Verdure gathered the priests, instructing them to build temples to contain the forbidden knowledge. The priest Kasala who lived around that time also narrates the establishment of Aaru Village, despite other historical accounts in-game pointing to Aaru Village's founding happening considerably long after the Forbidden Knowledge outbreak by a group of desert folk led by the Old Blind Poet.[Lore Discrepancy 8]
 Rukkhadevata also expended a great deal of her power to suppress forbidden knowledge and regressed into a childlike form. Even this, however, was not enough; in the end, Deshret sacrificed himself to finally put an end to it.
 Around this time, Thoth, Heryshaf, and Sobek are imprisoned within Aaru for persuading King Deshret in taking the path of Forbidden Knowledge. He told them that they could only be freed if someone answered correctly to three questions given to him by Nabu Malikata. In the span of thousands of years, three people would answer each of those questions separately.
 King Deshret's civilization fell and splintered into many smaller, human-led city-states.
-Ay-Khanoum
+#### Ay-Khanoum
 Nabu Malikata and King Deshret build Ay-Khanoum, the "City of Amphitheaters," for the Jinn. Its name means "City of the Moon Maiden" in the Jinn's ancient language.
 According to some legends, King Deshret captured the Jinn in magic bottles marked by his seal, although the Jinn were also his willing servants in his cause of conquering the world and created the entrance to the Mausoleum of King Deshret for him. The reality of those described events remains dubious.[Lore Discrepancy 9]
 Nabu Malikata is burned to ashes in the "flames of wrath" for sharing Celestia's secrets with King Deshret, and the city of Ay-Khanoum gets presumably engulfed by a sandstorm and later abandoned.
@@ -358,7 +358,7 @@ Gurabad's nobles blamed the kingdom's dire situation solely on the rebellions, l
 After several revolts ultimately transforming into a large uprising during Gurabad's later years and decline in power, Shiruyeh's rebellion comes out successful in the overreaching conflict. Shorty after however, Liloupar uses the power of the "dark abyss," destroying most of the city with its king transformed into a dark monster.[Lore Discrepancy 12]
 When King Deshret returned to Gurabad and learned of what Liloupar had done, he punished her by splitting her soul into seven fragments and scattered them across the Desert of Hadramaveth, each guarded by a sage.
 Shirin and Shiruyeh fell alongside the city into an abyss, where they still dwell according to Liloupar. In the culture of the Eremites, the name "Shiruyeh" came to be associated with cowardice and traitors, and both him and his mother Shirin are usually regarded as the main reason for as to why Gurabad fell.
-Fontaine
+### Fontaine
 Sometime after the fall of Gurabad in Sumeru, Remus arrives in the High Seas seeking a place to die. There, he accidentally discovers the ruins of a forgotten city and meets the city's only surviving inhabitants: Sybilla, a former envoy tasked with guarding the Irminsul tree there, and the other Golden Bees. They foretell that Remus was destined to come here; that he will create a new, prosperous and thriving nation; and that the nation's desire for justice will lead to its downfall. Remus' begrudging acceptance of his destiny causes the Irminsul to turn into a golden ship, which they use to establish the empire of Remuria over the waters.
 Remus' reign is prosperous, becoming known as the "golden era" and the "grand symphony" of Fontaine. Remus is credited for helping his people develop agriculture, construct giant cities and temples, and spread the beauty of music and art. To push his dream of creating a harmonious, enlightened civilization, he uses the Fortuna to call other tribes to join the empire of Remuria and conquers any tribe which refuses to join him, such as the tribe which Erinnyes and Cassiodor hailed from.
 After turning Remuria into a flourishing civilization, Remus' worries about its future leads him to seek a way to avert the destruction which Sybilla had prophesied. Though she believes it to be a futile effort, citing the rise and fall of civilizations as the law of Fortuna, she points him to Egeria, who was imprisoned in the depths of the Primordial Sea, to find a possible solution.
@@ -377,7 +377,7 @@ The Harmost Boethius, seeing his retreat as a betrayal, steals the golden Ichor 
 Remuria and its peoples are sunk under the sea at the same time the Dragon is sealed. The golden Ichor is eventually corroded by the Primordial Sea and the survivors turn back into "Barbarism and Annihilation".
 After Remuria is destroyed and sinks deep underwater, Celestia commands Egeria to return from her primeval prison to take over Remus' position and rule Fontaine.
 Egeria returns to Fontaine and gathers the survivors, mediating between their feuds, and instructs them to establish new cities around flowing springs, thus commencing an era guided by law which endures to the present day. She is awarded a Gnosis, ascends as the Hydro Archon, and becomes one of The Seven.
-Natlan
+### Natlan
 Human civilization in Natlan collapses and is reclaimed by the dragon civilization of Natlantea, lead by Xiuhcoatl and the Thirteen Sovereign Lords.
 Most of Natlan's Angels are "devoured" by the dragons.
 Natlan does not take part in the Archon War — it is instead dominated by in-fighting among the dragons.
@@ -395,13 +395,13 @@ The Three Princes and ten of the Thirteen Lords are slain during the battle.
 Xbalanque and Kukulkan each take one of Xiuhcoatl's eyes, swearing an oath to maintain peace between humans and dragons.
 Xbalanque borrows Ronova's power to set up a system of "rules" for mortal humans to ascend as the Pyro Archon, as well as the Ode of Resurrection.
 ~2000 years ago ― The territory ruled by the Ninth Lord Ixlel, Chichen Uctokah, falls to ruins.
-Snezhnaya
+### Snezhnaya
 3,200 — The city of Kitezhgrad is founded.
 3,200–2,000 years ago[Assumption 9] — Anastasya and Saarelainen are incited by the Belyi Tsar to open a gate into the Shadow Realm. The opening of the passage causes the corruption of the Abyss to begin seeping into the world and triggers numerous Abyssal disasters. Anastasya is erased by the Heavenly Principles as punishment.
 Saarelainen ascends to Celestia and enters into an agreement with the Heavenly Principles, offering to have his body used in the creation of the seven Gnoses in exhange for the revival of Anastasya.
 2,000 years ago — The Belyi Tsar becomes the first Cryo Archon of Snezhnaya. His royal court is located at Zapolyarny Palace.
 Under the Belyi Tsar, Snezhnaya exists as an imperial aristocracy. The Snowland Fae serve as the ruling class, leading lives of luxury and excess.
-Khaenri'ah
+### Khaenri'ah
 ? years ago ― Khaenri'ah is ruled by the Crimson Moon Dynasty.
 Early in this period, the priests convinced their "muddle-minded king" that the Crimson Moon (the fusion of the Iridescent Moon's remains and the Abyss) was an all-powerful being, and encouraged its worship among the people. In truth, however, they were likely just interested in using it as a link to the Abyss.
 In descendants of the royal bloodline, the power of the Crimson Moon begins to manifest as the 'Balemoon Bloodfire'.
@@ -413,16 +413,16 @@ The Crimson Moon Dynasty is eventually toppled in a coup, and the Eclipse Dynast
 Arlecchino speculates that the usurpers may have opposed the discovery of a direct connection to the Abyss, or were incited by an ideological divide.
 At some point, the development of Field Tillers (Ruin Guards) and other automatons now known as Ruin Machines began, likely with the purpose of combating Celestia.
 >2000 years ago ― A diplomatic team from Khaenri'ah, including Oogura and Ooshima, travels to Enkanomiya. They attempt to steal the forbidden book Before Sun and Moon, but are thwarted by Antei, who manages to destroy their Ruin Guard at the cost of his own life.
-Currently Unknown Regions of Teyvat
+### Currently Unknown Regions of Teyvat
 ? years ago — The Beast of Thunder enslaved a group of people with lightning and wreaked havoc on the land. The Thundersoother, whose family was killed in some sort of sacrifice, went to the cave of the Beast of Thunder, which was either near or in a volcano. He fought and beheaded the Beast of Thunder, and received a crown for his accomplishment, but spent his final days in solitude.
 ? years ago — The Berserker's homeland was consumed by flame during a war between gods and mortals. Seemingly the only survivor and a powerful warrior, the Berserker's iron mask was burned onto his face when his homeland fell and he went insane from the desire for revenge against Celestia. He went on a rampage, fighting humans, monsters and gods alike over time. At one point he even apparently fought a single giant monster for several years before killing it. However, it seems he eventually died, either in battle or after defeating whatever his last enemy was.
-Post-Archon War
+## Post-Archon War
 2000 years ago — The Archon War comes to an end as the final divine seat in Celestia is claimed, cementing the positions of The Seven's original members. Defeated gods who refused to live under The Seven's rule fled to islands in the Dark Sea, where they became evil gods.
 After Barbatos pays a visit to Morax — not in need of assistance, but rather to explore the neighboring country — the first iteration of The Seven would often gather in Liyue Harbor.
 2000–500 years ago — Over the course of 1500 years, the original Cryo, Dendro, Electro, Hydro, and Pyro Archons pass away, leaving only Barbatos and Morax as the remnants of the original Seven. It is unknown how many times those positions have changed hands, but they have since been replaced by the Tsaritsa, the Lesser Lord Kusanali, Ei, Focalors, and Mavuika, respectively. Of the divine archons, the Lesser Lord Kusanali is the youngest, having been born after the cataclysm 500 years ago. Mavuika is a human born sometime before the Cataclysm, and reborn more recently (her exact age is unknown).
 The original Seven's sworn duty to guide humanity is no longer honored by some of the newer Archons.
-Mondstadt
-Mondstadt's Aristocratic Period
+### Mondstadt
+#### Mondstadt's Aristocratic Period
 See also: Mondstadt Aristocracy
 Early Aristocratic Period
 2600 years ago
@@ -441,7 +441,7 @@ Windblume, a festival that celebrates the Thousand Winds.
 Weinlesefest, a festival that celebrates the return of the Anemo Archon when the west wind blows every fall during the harvest season.
 2600–500 years ago ― The incident known as "The Tyrant's Final Fury" occurs.
 For about one year, the first Field Tiller shot missiles from Stormterror's Lair at anyone who approached. The first Field Tiller had wandered into the abandoned tower of Decarabian after being damaged by Lupus Boreas, who mistook it for a challenger when it wandered into his arena.
-Late Aristocratic Period
+#### Late Aristocratic Period
 ~>1000 years ago
 
 ~1,000 years ago ― The Lawrence Clan became the foremost clan in Mondstadt and became the main rulers of the city. However, they grew corrupt and fell to degeneracy, eventually becoming tyrants who enslaved and tormented the common people while viewing themselves as overlords and kings.
@@ -487,7 +487,7 @@ The Barbatos Statue, which was originally erected by Venerare but taken down by 
 This tree has a mysterious connection to Celestia; Venti channels power from it to purify himself from the Abyss' influence, as well as to heal his body after getting his Gnosis forcefully taken by Signora.
 ? years ago ― The Great Fire of Fall Equinox reduces the Mondstadt Library to one-sixth of its former size. However, the contents within the library's restricted section, located behind the poplar doors in the library basement, were left untouched.
 ? years ago ― Boreas and his wolf pack did not originally live in Wolvendom, but moved there at an unknown point in time. It is unclear whether the Temple of the Wolf, located near the Thousand Winds Temple, formerly housed Boreas' spirit.
-Liyue
+### Liyue
 After Barbatos pays a visit to Morax — not in need of assistance, but rather to explore the neighboring country — the first iteration of The Seven would often gather in Liyue Harbor.
 2000 years ago — With their combat prowess no longer needed, some adepti seclude themselves in Jueyun Karst. Others ask Morax to transform their mortal bodies into stone, resulting in the stone figures seen around Liyue.
 Unlike the adepti, the Yakshas suffered a gruesome fate. The hatred emanating from the demons tainted their souls, while the unending slaughters they participated in accrued karmic debt. One by one, the yakshas went mad, died, and/or disappeared.
@@ -499,22 +499,22 @@ March 3, ? years ago — Qiqi is born as a human.
 >1000 years ago — Azhdaha begins to forget those around him, his memories eroding. Morax attempts to help him fix his deteriorating memory, but the solution doesn't work. He begins to become irritable, his spirit naturally angry for whatever reason.
 1000 years ago — The people of Liyue mine in the mountains, overexploiting the area for resources. This causes the Ley Lines to quake, causing great suffering to Azhdaha, who is sustained and nourished by their energy. The pain, combined with his inability to recognize his loved ones, enrages him, and he attacks the Chasm in an attempt to stop his anguish. He destroys the settlement at Tianqiu Valley in the process.
 Through the combined efforts of Morax, Mountain Shaper, Moon Carver, and a third currently unknown adeptus, Azhdaha is sealed in a pocket dimension at Nantianmen.
-Inazuma
+### Inazuma
 Because Inazuma lies close to the Dark Sea, the Shogunate has been drawn into numerous wars throughout the years.
-Tsurumi Island
+#### Tsurumi Island
 >1500 years ago ― Ruu is born among the people of Tsurumi Island and makes preparations to participate in the rituals to the Thunderbird. While practicing his singing, the Thunderbird overhears him and is captivated by the sound of his song. Ruu attempted to befriend the god and give her the name "Kanna Kapatcir," as the Thunderbird had forgotten her own name. They promised to meet each other again in the future.
 However, as the situation on the island worsened and many islanders left only to never return — which people took as a sign that they had died, when in actuality they had settled onto the other islands of Inazuma — Ruu volunteered to be sacrificed, believing this would please the Thunderbird and bring the missing people back.
 Instead, she becomes enraged upon witnessing his death, viewing his sacrifice as the killing of innocents and a promise broken, and retaliates by destroying the area and killing the entire tribe. To hear Ruu's singing again, she uses her powers to cause a ley line disorder, resulting in the entire island continuously reliving its day of destruction.Afterward, the Thunderbird flies over to Seirai Island.
-Seirai Island
+#### Seirai Island
 500 years ago ― after arriving at Seirai Island, Kapatcir wreaked havoc upon Seirai Island, destroying much of it and leaving the city of Hiraumi in ruins. To protect her people, Ei hunted and killed Kapatcir as a "monster" atop Amakumo Peak, who viewed her as an "obstacle to progress."
 Upon her death, a massive thunderstorm formed, contained only by the protective Warding Stones.
 The Asase Shrine was built to suppress the lingering hatred and regret that became the Thunder Manifestation, and the Koseki Village was founded for those living on the island.
-Narukami Island
+#### Narukami Island
 ? years ago ― The unnamed author of New Chronicles of the Six Kitsune is born in the Hakushin Lands.[Assumption 14]
 ? years ago ― The Kitsune Saiguu moves from the Hakushin Lands to the Grand Narukami Shrine.
 At some point in time, the Kitsune Saiguu defeats the Great Tengu in a race, and the Great Tengu becomes her bodyguard thereafter.
 The Kitsune Saiguu and the bake-danuki Ioroi often compete with each other. One day, Saiguu decides to trick both Ioroi and Baal at the same time: she challenges Ioroi to pluck a Naku Weed from the Tenshukaku gardens. When Baal catches him in the act and nearly kills him for it, Saiguu comes to his rescue and persuades Baal into not only sparing him, but also putting him under her command as the Hidden Protector of the Grove, the protector of Chinju Forest.
-Sumeru
+### Sumeru
 Following the death of King Deshret — Somehow, a man known as Shah Ramshahr comes to be credited with building the seven towers that were built during the eradication of forbidden knowledge. The towers, which are only known to have been built at the time of King Deshret's death, come to be known as the "Towers of Betrayal."
 Under the rulership of Shah Ramshahr, who is implied to have usurped the throne of Gurabad from Kavusbay, a descendant of Shiruyeh, seven cities each ruled by a king would come to be built around the seven towers. Among which included Ay-Khanoum (which was apparently rebuilt after its initial destruction), Gurabad (a rebuilt version), Saleh, and Tulaytullah.
 Eventually, Shah Ramshahr perishes and a minister known as Turan Khagan, who reigned over Saleh, becomes regent to rule in the place of Shah Ramshahr's young son, Artaxir. Turan Khagan is alleged to have subsequently assassinated Artaxir, and was later himself executed with his three sons. Shah Ramshahr's royal power is then transferred among the numerous states that had broken free of his tyranny.
@@ -553,11 +553,11 @@ The Old Blind Poet, once a general under Badanah and the master and teacher of t
 He then decides to lead a group of refugees to establish a settlement they would name Aaru Village after the devastations caused by mortal rulers and their endless wars, awaiting the return of Al-Ahmar in hopes of prosperity for the desert.
 Sometime after, the Old Blind Poet goes to the rainforest for unknown reasons, with his fate left unrecorded.
 >1000-? years ago — The events surrounding Tulaytullah's decline and fall with the hero Xiphos, the endless wars for the throne of Gurabad, and the greed-driven exploitation and corruption perpetuated by the human rulers of the desert inevitably started a period of gradual slow decline. The unnatural desert climate caused by the celestial nail that fell thousands of years ago on Apep and the civilization of Ys only made this situation worsen, resulting in the many realms of the desert eventually being buried beneath the sands, leaving only ruins.
-Fontaine
+### Fontaine
 Cassiodor founds the Marechaussee Phantom to fight against the Golden Troupe.
 Egeria exiles all of the criminals from her nation, who live in misery as they are shunned by society.
 Eventually, some of these criminals beg for forgiveness, which Egeria heard through the waters. Egeria grants their wish for redemption, ordering them to guard her secret — the entrance to the Primordial Sea — beneath the waves. This results in the construction of the Fortress of Meropide, where the prisoners live and guard the path to the Primordial Sea. However, this secret would eventually become forgotten over time.
-Natlan
+### Natlan
 ~2000 years ago ― Ochkanatlan, the Eternal Empire, is founded by followers of Xbalanque. After Xbalanque "[arises] from the throne to enter the Sacred Flame," Och-Kan takes over as its king.
 The seven tribes form the Grand Alliance, placing their authority in the hands of Och-Kan.
 Och-Kan builds Ochkanatlan upon the remains of Chichen Uctokah. Ixlel initially helps him, but resists when he traps her in the Old Core of Chu'ulel and tries to coerce her into powering his city. Och-Kan uses his own "draconic half" to create a new Core of Chu'ulel that he could completely control.
@@ -569,9 +569,9 @@ Sovereignty is returned to the six tribes. They reconnect with the Night Kingdom
 >1000 years ago ― Due to a civil war in Natlan, the Muratans are exiled and split into two. Some of them leave Natlan and eventually settle in Mondstadt. (See Vennessa's section) The rest are forced to live away from the other tribes at Tenochtzitoc, where the Easybreeze Holiday Resort now exists.
 >1000 years ago ― Cochanina, an ancient Pyro Archon, drives the Volcano Lord out of the People of the Springs.
 ~500 years ago ― Mavuika is born before the Cataclysm occurs.
-Snezhnaya
+### Snezhnaya
 600-700 years ago — Kyryll Chudomirovich Flins is born into fae nobility.
-Golden Apple Archipelago
+### Golden Apple Archipelago
 <2600 years ago ― After Minacious Isle is formed, a group of people gets shipwrecked there, including a grandmother with a family heirloom from her hometown. These people go on to live across the archipelago for at least five generations.
 The speakers of Conch Retrospection I: Songs of a Distant Home (Five Mountains, Two Paths, One River, Four Winds, and Clan of Song) span a minimum of four generations starting with the grandchild of the first grandmother (the addressee and speaker, respectively, in Five Mountains), or five when including the first grandmother. It is unknown how many generations are not represented by the Echoing Conches. The tightest plausible timeline is as follows:
 Let Person Z be the speaker of Five Mountains. Her grandchild, who she speaks to in Five Mountains, is Person A. Person A is from generation #1.
@@ -581,22 +581,22 @@ The speaker of Four Winds could be Person C (generation #4), still a child.
 The "Mother" in Clan of Song is likely not the speaker of One River, as while they both sound elderly, they have different voices. She could be the mother between Person B (generation #2) and Person C (generation #4), which would make her from generation #3. This would also make the other speaker in Clan of Song Person C (generation #4), now grown.
 500 years ago ― A pirate crew from a Shogun-ruled Inazuma is separated when their boat splits in half. One group gets shipwrecked on the Nameless Island between Broken Isle and Twinning Isle, while the other group drifts southeast until they end up southeast of Twinning Isle. The pirates lose all of their treasure except for a samurai puppet that they stole, which is later relocated to the Central Platform.
 500 years ago ― The pirates and islanders figure out a way to get off the archipelago.
-Pre-Cataclysm
+## Pre-Cataclysm
 >500 years ago
 
-Mondstadt
+### Mondstadt
 >500 years ago ― Arundolyn, Rostam, and Rosalyne-Kruzchka Lohefalter are born.
 >500 years ago ― Arundolyn and his childhood friend Rostam grow up together in Mondstadt and eventually both join the Knights of Favonius. Arundolyn becomes the Grand Master known as the "Lion of Light," while Rostam becomes the "Wolf Pup."
 Rostam gained the title of Wolf Pup when he was 27 years old. He preferred doing dirty work in the shadows, without restraints of being a knight, so that Arundolyn could remain a model knight. It is said that he continued running the secret society established around 500 years earlier by Kreuzlied.
 Rostam taught the Knights of Favonius his sword style, the Favonius Bladework, which continues to be used to this day. Arundolyn's fighting style, which wielded a greatsword in one hand and a longsword in the other, required immense strength that few were able to replicate, and so it soon died out.
 >500 years ago ― Rostam and Rosalyne-Kruzchka Lohefalter fall in love.
 >500 years ago, just before the cataclysm ― Rosalyne leaves Mondstadt to study at Sumeru Akademiya.
-Liyue
+### Liyue
 Morax signs a contract with an unknown party, agreeing to not disclose whatever is about to happen in the cataclysm.
 Among the five Yakshas, only Bosacius and Alatus remained. Before he went insane, Bosacius wished to seal off his treasure and to be done with this world.
 After Bosacius went insane and abandoned his post, he was drawn by the conflict of The Chasm and went there to fight.
 Ultimately, Alatus (Xiao) became the sole known yaksha left in this world.
-Inazuma
+### Inazuma
 >500 years ago
 
 >530 years ago ― A samurai named Yanagibashi Takuto accidentally stumbles into the Mikawa Flower Festival. 
@@ -609,14 +609,14 @@ Takamine the Mistsplitter challenges the Great Tengu to a duel, which ends in a 
 The kitsune Urakusai writes the original Chronicles of the Six Kitsune.
 Urakusai does something that greatly angers the Kitsune Saiguu, leading her to banish him. What he did is no longer clear, but it may relate to the Abyss' invasion of Teyvat during the cataclysm.
 After Urakusai's banishment, the Kitsune Saiguu moves from the Grand Narukami Shrine to Tenshukaku in preparation for the Abyss' attack.
-Sumeru
+### Sumeru
 Slightly over 500 years ago ― Rosalyne-Kruzchka Lohefalter moves from Mondstadt to Sumeru to study at the Sumeru Akademiya.
-Fontaine
+### Fontaine
 While knowing she could not make an enemy of the divine, Egeria did not want harm to befall her followers because of the prophecy. She assigned Focalors, one of her Oceanid followers, to be her successor, hoping that she would be able to concoct a plan to deceive Celestia.
 The Fleuvre Cendre, ruled by the outlaw Eduardo Baker, runs afoul of the bureaucracy of the Court of Fontaine; it is raided by the Maison Gardiennage and its leaders arrested. Eduardo is sentenced to exile in the Great Red Sand.
 The Siege of Poisson — While being led to exile, Eduardo is freed by his henchmen and flees to Poisson, taking the Maison Gardiennage personnel who had been escorting him as hostages. Poisson is razed in the ensuing battle between Eduardo's faction and the Gardes, resulting in the deaths of many of its residents. The mayor of Poisson, Renault de Petrichor, likely died in the siege.
 In the aftermath of the siege, Renault's son, Rene de Petrichor, and Eduardo's son, Jakob Baker, are sent to the Narzissenkreuz Institute, where they befriend Alain Guillotin and Mary-Ann Guillotin.
-Khaenri'ah
+### Khaenri'ah
 >500 years ago ― Vedrfolnir is born, followed by his younger brother Dainsleif.
 Irmin ascends to the throne, becoming the last Vinster King of the Eclipse Dynasty.
 Eventually, Hroptatyr and Vedrfolnir become Irmin's most trusted advisors, and Rhinedottir, Surtalogi, Rerir, and Dainsleif also rise to positions of prestige.
@@ -632,7 +632,7 @@ At some point, Irmin decrees that all descendants of the Crimson Moon Dynasty be
 Vedrfolnir warns Irmin that continuing to pursue the Abyss will inevitably lead to the fall of his nation. Enraged, Irmin gouges out Vedrfolnir's eyes and casts him into the palace dungeons.
 When he hears of his brother's imprisonment, Dainsleif mounts a rescue operation with Rerir, Hroptatyr, Rhinedottir, and Surtalogi. Incidentally, it also becomes a coup d'état. In response, the king activates certain "secret mechanisms," which seems to attract Abyssal monsters to the palace.
 Rerir sees Tholindis enter a portal to escape the monsters, but cannot follow. He rushes back to the group and joins Hroptatyr, Rhinedottir, Surtalogi, and Vedrfolnir in dividing up the Abyssal energy absorbed by the Traveler's sibling. They each take one-sixth, which grants them "world-shattering" power. However, they also become known as the Five Sinners of Khaenri'ah.
-Cataclysm
+## Cataclysm
 500 years ago
 
 Monsters from the Abyss invade the aboveground world of Teyvat, causing widespread devastation.
@@ -645,7 +645,7 @@ Due to the Traveler's sibling's journey with Dainsleif taking place after the ca
 Before meeting Asmoday, Lumine twines an Inteyvat in her hair.
 If Aether is chosen as the Traveler, it is implied Lumine picked the flowers from Khaenri'ah herself. If Lumine is chosen as the Traveler, it is implied Aether gifted them to her after returning from Khaenri'ah to wake her.
 The twins attempt to leave immediately, only to be stopped by Asmoday. The twins battle against Asmoday in last-resort attempt to leave, spawning wings and custom swords. The twins lose the fight, with Asmoday trapping the Traveler's sibling first within a cube, and then the Traveler after they attempt to free their sibling. The Traveler falls asleep within the cubes once again for the next 500 years.
-Mondstadt
+### Mondstadt
 During the cataclysm, The Knights of Favonius, led by the current Grand Master Arundolyn and Rostam, go on an expedition to Khaenri'ah to fight the monsters.
 Rostam mentors a man known as the White Knight (possibly "Roland" who loved justice above all else and fought against the monsters of Khaenri'ah. As he fought monsters, he came to be known as the Bloodstained Knight, and people started fearing him. He then ventures deeper into Khaenri'ah and dies battling monsters. In the depths of the world, he learns about the origin of the monsters that destroyed Khaenri'ah and the ultimate injustice that turned the people of Khaenri'ah into monsters, therefore joining the Abyss Order.
 An alchemist from Khaenri'ah, "Gold" Rhinedottir, creates one of her masterpieces, Durin. She sends Durin and other creatures she created to the continent of Teyvat to "display [their] beauty." Upon reaching Mondstadt, however, Durin lays waste to the city, although it is suggested that Durin was not conscious of his actions after reaching Teyvat until Dvalin fatally wounded him in their battle.
@@ -654,7 +654,7 @@ The people's cry for help are heard by the Anemo Archon, who calls upon Dvalin. 
 Durin's corpse falls over on Dragonspine and the power inside Durin's blood seeps into the land, reviving the Frostbearing Tree. Durin's blood appears to coagulate as Scarlet Quartz, due to the high concentrations of the mineral in Wyrmrest Valley, wherein Durin's heart still beats.
 Rosalyne-Kruzchka Lohefalter returns to Mondstadt and learns of Rostam's death. In her rage and despair, she uses the art of liquid flame she learned at Sumeru Akademiya to turn her body into that of living flame to avenge him, and becomes known the Crimson Witch of Flames.[Assumption 17]
 Dornman Port stood on the brink of destruction. Many knights gave their lives defending their homeland, and their graves now lie beneath the city.
-Liyue
+### Liyue
 The Chasm and Dunyu Ruins are two known locations majorly impacted by the cataclysm.
 An 'iron meteorite' impacted the Chasm and then monsters poured out of the Chasm and in response, Morax sent the Millelith to defend and evacuate the miners.
 An unnamed yaksha — who had once abandoned their duty to defend Liyue — returned to fight alongside the Millelith. The yaksha and Millelith who chose to lead the vanguard ultimately perished in battle.
@@ -663,7 +663,7 @@ There were very few survivors of the conflict in the Chasm. One such person was 
 What occurred in Dunyu Ruins is unknown, but its people decided to abandon the city and move to Liyue Harbor; none of the refugees nor adepti have spoken about what happened there.
 The emerging abyssal influence was said to be the reason people abandoned Dunyu Ruins, and it became a ruin.
 Dunyu Ruins may be the byproduct of the main conflict in the Chasm, due to the fact that Bosacius commanded the Millelith force to hold the line at 60 miles outside The Chasm at all costs, which can mean the nearest location, Dunyu Ruins, was also affected by the Chasm's waves of monsters as well.
-Inazuma
+### Inazuma
 Kujou Shigeyori built the fortress and established the Kujou Encampment on the battlefield front in Kannazuka.
 Takamine the Mistsplitter and Mikoshi Chiyo are among those who campaigned alongside Ei (acting as the Raiden Shogun) against the dark forces that emerged during the cataclysm.
 Takamine is eventually overwhelmed by the monsters and disappears, despite his determination to return to Asase Hibiki's side.
@@ -675,13 +675,13 @@ During Khaenri'ah's destruction ― Makoto leaves Ei behind to defend Inazuma, a
 When Ei arrives to Khaenri'ah, she finds Makoto dying in her arms. She enters Makoto's mind and hears Makoto's last words. Ei decides to save Makoto's realm of consciousness and bring it back to Inazuma.
 When Ei returns to Inazuma, she finds that the Sacred Sakura miraculously appears at the top of Mt. Yougou, although according to everyone else, the Sacred Sakura has existed for ages. Ei eventually accepts that the tree is the result of the miracle surrounding Makoto's consciousness while also surmising its sudden growth was the work of Istaroth, the Ruler of Time.
 The Sacred Sakura's power help Ei to overcome the monsters and quell the disaster in Inazuma.
-Sumeru
+### Sumeru
 500 years ago ― Unlike the rest of The Seven, the Dendro Archon Greater Lord Rukkhadevata is not summoned to Khaenri'ah, as she is tasked with protecting Irminsul.
 Forbidden knowledge contaminates Irminsul, and by extension, Rukkhadevata herself. Since she cannot "erase" herself to purify Irminsul, she creates a successor, Lesser Lord Kusanali, to act as her reincarnation in the next samsara.
 The king of the forest, Viaghara, dies protecting Dharma Forest. His successors today are the Rishboland Tigers.
 At some point, the huntress Viridescent finds the blind younger brother of the Bloodstained Knight in Dharma Forest. She is unable to prevent his death at the hands of Abyssal monsters, but goes on to fulfill his dying wish, enacting vengeance on the beasts for the suffering they caused.
 Eventually, Viridescent undergoes erosion and becomes tainted by "black blood" of the monsters she slew. The Bloodstained Knight encounters her in this state and kills her, as she had become a monster herself.
-Girdle of the Sands
+#### Girdle of the Sands
 The Gate of Everlasting Mourning serves as the epicenter of the Abyssal invasion into the nations of Teyvat. The monsters tear open a "great rift," which becomes known as Tunigi Hollow.
 The Hydro Archon Egeria falls in battle at Tunigi Hollow. Her body is transformed into a "sea of pure dew," the Amrita, which concentrates in the Vourukasha Oasis.
 However, Egeria cannot "be reborn in a purer plane," as she has been tainted with Abyssal corruption. Thus, the Dendro Archon Greater Lord Rukkhadevata causes the Harvisptokhm to grow from the Amrita, granting Egeria's remaining consciousness an anchor in this realm.
@@ -694,14 +694,14 @@ The Pari work with Nagarjuna and his Darshan to perform the Rite of Chinvat. Zur
 Later, Zurvan fuses the strongest Khvarena into the five Great Songs of Khvarena, which she uses to cleanse the land. Afterwards, four of the Great Songs are scattered, but Zurvan hides the fifth in the Vourukasha Oasis. The Oasis begins to continuously birth new Pari.
 Some members of the Darshan choose to remain in the Girdle of the Sands and take on the responsibility of maintaining the Harvisptokhm's seal. They forge Laupa connections with the new Pari and begin to call themselves the "Order of Skeptics."
 Sometime afterwards, Dainsleif leaves the Vourukasha Oasis alongside the Traveler's sibling.
-Fontaine
+### Fontaine
 500 years ago ― Egeria dies and Focalors takes over. Due to differences in ideology between Egeria and Focalors, the Oceanids refuse to obey Focalors and go on self-imposed exiles from Fontaine.
 The director of the Narzissenkreuz Institute, Lyris, who was herself an Oceanid, also disappears.
 The great beast Elynas appears in Fontaine, spreading severe pollution to the land and sea. Basil Elton, vice-director of the Institute and former Admiral of the Fontaine Navy, comes out of retirement to fight against the threat. The Fontaine Armada set off for what would be their final battle; for 35 days it pursued Elynas, all the while attracting monsters from the Abyss. After finally catching up to the beast, the armada slammed into him, which destroyed the ship and killed all its crew while also mortally wounding Elynas.
 Elynas eventually dies from his wounds, but maintains his consciousness.
 A massive flood later called the "first diluvian period" (or "first flood period") submerges much of Fontaine, including the Narzissenkreuz Institute. The Institute, now flooded and without a director or vice-director, officially closes; Jakob and Rene are adopted by Karl Ingold, while Alain and Mary-Ann are adopted by Emanuel Guillotin.
 At some unknown point, Alain enrolls into the Institute of Natural Philosophy in pursuit of mechanical research.
-Natlan
+### Natlan
 500 years ago – The Abyss invades, and Natlan sustains more damage than any other region in Teyvat due to its weakened Ley Lines. This marks the beginning of the Night Warden Wars.
 Around this time, there is great infighting among the tribes.
 Bakunawa is created by Rhinedottir and enters in Tenochtzitoc, killing almost all of Muratans living there except Tenoch, who was exiled prior to the events of the cataclysm out of necessity.
@@ -716,7 +716,7 @@ Due to the consequences of long-time exposure to the Abyss, the people of Natlan
 Menilek tries to remove the Flamelord's Blessing from his Saurian companion Holawaqa Ngoubou, but the attempt fails.
 Mavuika's sister, Hine, assists in rebuilding the Scions of the Canopy.
 Not long after the Cataclysm, Capitano (then known as "Thrain") and his platoon flee to Natlan from Khaenri'ah. They stay there for a time, helping the tribes fight against the Abyss.
-Snezhnaya
+### Snezhnaya
 During the cataclysm, Nod-Krai is the first area corrupted by the Abyss, which manifests there as The Wild Hunt.
 Neither the Snezhnayan royal court nor the gods defend the borderland region, and Abyssal monsters raze it to the ground.
 Solovei, the Torchforger, and Aila, the first Moonchanter of the Frostmoon Scions, use the power of the moons to turn the tide against the Abyss. According to the Scions' records, Aila travels to the Pillar of Embla at Solovei's behest, "[lighting] a beacon to dispel the darkness." By another account, Solovei borrows power from Aila and "[raises] that first beam of light."
@@ -727,14 +727,14 @@ Most of the fae nobility disapprove of the change, including Flins, who leaves S
 Over time, the fae lose much of their political influence and fall into obscurity.
 Reed Miller becomes an infamous thief known across Teyvat. He seeks to build an "Elysium" for the poor and downtrodden on the wealth of the rich, and founds the Treasure Hoarders on this principle.
 The Snezhnayan royal court eventually sentences Reed Miller to death for his crimes, although it is unclear whether his execution actually succeeds.
-Khaenri'ah
+### Khaenri'ah
 Despite their tremendous power, the Five Sinners of Khaenri'ah do nothing to defend their homeland.
 Ronova, the Ruler of Death, places a curse on all Khaenri'ahns. Those of pure-blooded descent are deemed "the greater sinners" and punished with the curse of immortality.
 Dainsleif is also cursed with immortality, but is gifted a ring by his brother, Vedrfolnir, that continuously resets his body's condition. However, his mind is still affected by erosion.
 The Traveler's sibling witnesses Khaenri'ah's destruction. They return to where the Traveler still lay unconscious from their crash-landing in Teyvat, wakes them up, and briefly takes them to Khaenri'ah before attempting to leave this world for another. They are intercepted by Asmoday, the Ruler of Space, who traps and separates them.
 At some point, King Irmin becomes "indisposed" and Knight Marshal Anfortas of the Alberich Clan steps in as Regent, taking Irmin's place at the Regnum Concilium Ultimum.
 Sometime later, Anfortas leads the Schwanenritter to evacuate Khaenri'ahn survivors aboveground to Sumeru. The Schwanenritter and their Ruin Golems aid the locals in their battle against the Abyss, earning them the title "heroes of Dahri."
-Post-Cataclysm
+## Post-Cataclysm
 500–100 years ago
 
 The amount and activity of hilichurls in Teyvat drastically increases, as Khaenri'ahns of foreign ancestry were transformed into hilichurls as punishment for the cataclysm.
@@ -744,16 +744,16 @@ After witnessing the miracle granted by the sinner Vedrfolnir, Chlothar declares
 Not long after the founding of Abyss Order, the sibling parts ways with Dainsleif due to "finding the truth about this world."
 100 years after Abyss Order was founded, the Traveler's Sibling assumes leadership of the Abyss Order.
 After the cataclysm, September 13 — Rhinedottir creates Albedo. He is born after the destruction of Khaenri'ah and has never seen the nation firsthand.
-Mondstadt
+### Mondstadt
 ? years ago[Assumption 18] ― Before the Crimson Witch of Flame could be fully devoured by her own flames, Pierro of the Fatui Harbingers, finds her and recruits her, giving her a Cryo Delusion to put out her flames. The Crimson Witch of Flame becomes Signora, the 8th of the Fatui Harbingers.
 400 years ago ― An ancestor of Ella Musk and Dr. Edith writes "An Investigation into the Cultural Customs of the Wind Kingdom," which is excerpted in Breeze Amidst the Forest.[Translation Note 5]
 >300 years ago ― Olaf, a denizen from Springvale, is born.
 300 years ago ― Olaf is frozen by a Cryo Regisvine while attempting to hunt a certain breed of boar, prized for its extraordinarily sumptuous taste, that is driven to extinction everywhere except for Dragonspine. According to stories passed down during his time, Springvale was formed around a spring created by melted ice and snow from Dragonspine, so it was established after Sal Vindagnyr froze over.
 <200 years ago ― A Lochfolk named Callirhoe, also known as the Spring Fairy, moves to Springvale from Fontaine and blesses the waters. According to Olaf, there were no stories about the Spring Fairy during his time, indicating she probably arrived after his accidental cryopreservation.
-Liyue
+### Liyue
 <500 years ago — In Liyue, the cataclysm created a martial arts renaissance as people sought ways to fight the monsters that continued appearing even after the immediate monster threat ended. Yun Hui of the Yun Family, a clan of blacksmiths, joined forces with master craftsman Han Wu to produce a series of weapon designs now known as the "prototypes."
 Following their fathers' footsteps, Yun Huang and Han Ce cooperated to create the Blackcliff Series.
-Inazuma
+### Inazuma
 After the cataclysm ― Ei officially takes up the position of Electro Archon after Makoto's death. As she was Makoto's kagemusha and adopted Makoto's titles as her own, most are unaware of the original Archon's death.
 Disillusioned with Celestia after witnessing the events at Khaenri'ah, and in her grief on the losses she sustained over the course of the cataclysm, Ei decides to attain "eternity" by creating a puppet in her likeness. She first experiments with the technology and creates her first prototype, which takes the form of a young male vessel. After seeing him shed tears after his creation, Ei decides he is too delicate to handle the Gnosis and instead seals his powers and leaves him to live his own life. Now armed with the knowledge of how to create puppets, she makes several other failed products, before abandoning her quest to create a new vessel to house the Gnosis entirely.
 Ei establishes the Tri-Commission, composed of the Tenryou Commission, the Kanjou Commission, and the Yashiro Commission, which oversee all matters in Inazuma.
@@ -791,7 +791,7 @@ After Kabukimono leaves Tatarasuna, he encountered a sickly child who is affecte
 After the events above, during his wanderings in Inazuma, Kabukimono names himself Kunikuzushi (Japanese: 国崩 lit. "Country Destroyer").
 As a result of Scaramouche removing all information about himself from the Irminsul in Inversion of Genesis, various aspects of the Tatarasuna incident and the fall of the Raiden Gokaden are vastly altered. All instances of Kabukimono or Kunikuzushi are entirely removed from history, and is replaced by entirely new characters. Dottore still caused the incident, but there is a "brave swordsmith" of the Hyakume Clan who rushed to the scene. He and Niwa both sacrificed themselves to disable the furnace, but neither of them survived.
 At some point, the Sacred Sakura takes on the shape of a kitsune head as a result of the kitsune's care for the Sacred Sakura.[Lore Discrepancy 16]
-Sumeru
+### Sumeru
 <500 years ago, October 27 ― Following the cataclysm, Lesser Lord Kusanali is born and rises to the position of Dendro Archon to replace Greater Lord Rukkhadevata, who disappeared during the chaos.
 Following the events of Akasha Pulses, the Kalpa Flame Rises when the memories of Greater Lord Rukkhadevata were erased from Teyvat, Lesser Lord Kusanali is believed by all, including herself, to have always been the original Dendro Archon, and that she lost all of her memories and knowledge during the cataclysm, resulting in her imprisonment by the sages.
 >400 years ago ― Zandik attends Sumeru Akademiya, hoping to further his research on creating "enhanced humans" despite rejection from his peers and teachers. Pierro tracks him down while following rumors about heresy and recruits him into the Fatui as the Harbinger Il Dottore.
@@ -800,13 +800,13 @@ Upon their departure, the Akademiya, seeking to cover up their departure, create
 200 years ago ― The most talented scholar of Sumeru Akademiya (before Lisa) graduates.
 >120 years ago, August 20 ― Faruzan is born.
 >100 years ago ― Faruzan is trapped within ruins related to King Deshret's civilization and was unable to escape until a century later.
-Girdle of the Sands
+#### Girdle of the Sands
 Sometime after the establishment of the Order of Skeptics, an investigation team from the Sumeru Akademiya arrives in the Girdle of the Sands to explore the Dahrian ruins.
 The Order of Skeptics warns them against entering the ruins, but to no avail. Ultimately, they decide to send Klingsor, then a member of the Order, with them for protection.
 While in the ruins, Klingsor succumbs to the allure of the Abyss and becomes an Abyss Herald. The fate of the investigation team is unknown.
 Afterwards, Abyssal forces attack the Vourukasha Oasis in pursuit of the Great Songs of Khvarena. Pari and human warriors fend them off, but as a precautionary measure, Zurvan seals off the Oasis and the Dahrian ruins in the area using the power of the Great Songs.
 According to Zurvan, the Order of Skeptics never recovers from this incident, having lost their all of their archives to fire. Without records of their ancient rites, the Order gradually neglects their duty to maintain the Harvisptokhm's seal.
-Fontaine
+### Fontaine
 ~499 years before the Archon Quest The Opera of Noirceur and Blancheur in Chapter IV: Act V - Masquerade of the Guilty[Assumption 21] ― Focalors avulses her divinity from her body and spirit, leaving behind Furina as her ''humanity''. Furina was then instructed by Focalors to publicly take the mantle of the Hydro Archon as a measure towards saving Fontaine from the prophecy.
 Focalors then creates and proceeds to seclude herself in the Oratrice Mecanique d'Analyse Cardinale, acting as the Oratrice's verdict-giving system. Continual trials to be held in the Opera Epiclese would allow Indemnitium—a form of power derived from people's belief—to be accumulated in the Oratrice, of which Focalors would allot a small amount to power Fontaine. The majority of the remaining power was to be stored and utilized when the people of Fontaine would hold the trial of the Hydro Archon, as stated in the prophecy.
 ~499 years later, the Oratrice sentences the Hydro Archon to death. Focalors bears the punishment, and has willingly given up her full authority as the Hydro Archon to the Hydro Dragon Sovereign, thus clears the people of Fontaine from their 'Original Sin', and making them - including Furina - fully human. As the result, the Hydro Archon's divine throne is destroyed - hence there will be no further Hydro Archons and the Oratrice is no longer functional - and the people of Fontaine can no longer be dissolved by the Primordial Sea water.
@@ -838,7 +838,7 @@ After being exiled to the Fortress of Meropide, Vautrin became a model prisoner 
 The Melusine Sigewinne, wanting to save a human friend, accepts a potion from her teacher to give her a more human-like appearance, with more natural skin and human hands. However, she ends up breaking an ancient Fontainian law regarding turning other species into human, resulting in her being sent to the Fortress of Meropide to serve out her sentence. She chooses to stay after her sentence is lifted to help the inmates with medical needs.
 ? years ago — Alain leaves the Marechaussee Phantom and establishes the Fontaine Research Institute of Kinetic Energy Engineering.
 Skirk arrives in Teyvat through the assistance of Surtalogi. She falls with the appearance of a shooting star into the seas of Fontaine, an event which was witnessed by a crowd of people in Fontaine, including Furina and Neuvillette.
-Snezhnaya
+### Snezhnaya
 <500 years ago — On Hiisi Island, Aila witnesses the birth of the new Goddess of the Frost Moon, whom the Frostmoon Scions worship as Kuutar. The goddess's familiars, the kuuhenki, are born alongside her.
 The Scions place statues of Kuutar's likeness all over Nod-Krai. Aila personally carves a particularly large version on Hiisi Island, known as the Idol of the New Moon.
 Faced with the Frostmoon Scions' devotion and expectations, Kuutar agrees to act as their goddess. However, she comes to find that they feel entitled to her power and care little about her as a person, instead pressuring her into granting their prayers by giving her unwanted offerings.
@@ -847,7 +847,7 @@ Shortly after the cataclysm, Solovei defends Reed Miller's dream of creating a "
 500 years ago — Pierro, a former court mage of Khaenri'ah, meets with the Tsaritsa and expresses support for her goals. They establish the Fatui, a formidable military force led by the Fatui Harbingers, with Pierro as its Director.
 400―350 years ago ― the Moon Goddess of the Frostmoon Scions, Kuutar, begins to feel that she can no longer satisfy her followers' demands. She joins the Fatui at the Tsaritsa's invitation, becoming the 3rd rank Harbinger and taking on the codenames "Columbina" and "The Damselette."
 Sometime later, she fulfills a yet-unknown promise to the Tsaritsa, which uses up most of her power.
-Khaenri'ah
+### Khaenri'ah
 At some point after the cataclysm, the Traveler's sibling wakes up first (again) and travels the world of Teyvat with Dainsleif.
 Both the Crimson Moon Dynasty and Alberich Clan survive the cataclysm and continue to produce descendants (such as Arlecchino and Kaeya).
 Pierro, having become embittered by the "foundational principles" of the world, meets with the Cryo Archon, the Tsaritsa, and decides to support her cause. They co-found the Fatui.
@@ -855,10 +855,10 @@ Later on, Thrain joins him as the First of the Fatui Harbingers, taking the name
 >100 years ago — Sometime after the events of Archon Quest Chapter III: Act VI - Caribert, the Abyss Order is founded by Chlothar Alberich with the intent of taking revenge on Celestia and The Seven.
 Near the end of their journey, the Traveler's sibling realizes the "truth of this world" and parts ways with Dainsleif. Eventually, the sibling aligns themselves with the Abyss Order and declares Dainsleif to be their enemy.
 After Chlothar is driven fully insane by the effects of the curse of immortality, he disappears and is presumed to have died in Avidya Forest after finally finding a way to break the curse. The Abyss Order continues operation, now under the control of the Traveler's sibling.
-Recent Past
+## Recent Past
 <100 years ago Note: The bullets below are arranged in order of relative reverse chronological order, estimated based on characters' apparent ages.
 
-Mondstadt
+### Mondstadt
 ? years ago ― One of the statues of the seven in Mondstadt goes missing over night having been stolen by the Abyss Order for their Loom of Fate operation.
 50–40 years ago ― Amber's grandfather, a renowned mercenary leader from Liyue, falls victim to a disastrous monster attack that leaves him the sole survivor. After being saved by a doctor from the Knights of Favonius, he decides to move to Mondstadt and become a member himself. There, he established the Outriders, a division of archer scouts whose members he personally trained. He also starts a family there.
 ~50 years ago ― Callirhoe, also known as the Spring Fairy, strikes up a friendship with Old Finch when he is a child. Their story becomes the basis for the book, Heart of Clear Springs.
@@ -897,7 +897,7 @@ Kaeya "traps" Diluc after Barnabas' defeat, allowing the Fatui guards to arrest 
 In the manga, Kaeya returns Diluc's Vision after he breaks out of prison, hiding it inside the Strange Vase that can be seen inside the Dawn Winery in-game.[Lore Discrepancy 19]
 The Traveler wakes up after being attacked by the Unknown God, finding the current state of Teyvat unfamiliar. They continue wandering alone for some time until they meet Paimon.
 2 months ago — The Traveler meets Paimon after saving her from drowning by fishing her out. After teaching the Traveler the common Teyvat language, she suggests that they look for the Seven Archons to see if they have clues about their sibling's whereabouts.
-Liyue
+### Liyue
 50–40 years ago — Amber's grandfather, a renowned mercenary leader from Liyue, falls victim to a disastrous monster attack that leaves him the sole survivor. After being saved by a doctor from the Knights of Favonius, he decides to move to Mondstadt and become a member himself. There, he established the Outriders, a division of archer scouts whose members he personally trained. He also starts a family there.
 Amber's grandfather is implied to be the adventurer whom Granny Ruoxin fell in love with and promised to live with at Qingce Village, who embarked on an expedition only to disappear. The Qingce Village Bulletin Board contains a message about an unnamed former villager who went to Mondstadt to become a knight, who has recently (as of the present day) returned only to "skulk about," though his manner of using a wind glider is apparently unmistakable.
 ~40–20 years ago — Big G has an accident and passes away. The village at Wuwang Hill suffers (another) disaster, and all the village's inhabitants (including Little Wu, Meng, Mumu, and Congzi) abandon their hometown, heading to Liyue Harbor.
@@ -916,7 +916,7 @@ Shortly after the closing, La Signora signed some mutual trade agreements with t
 1 year ago — Dongsheng commits tax evasion by intentionally failing to declare some furniture he had made at Fanmu's Carpenters.
 Shortly before the events of the Liyue Archon Quests — Tartaglia and Javert collect an outstanding debt held by the owner of Yanshang Teahouse, obtaining the Sigil of Permission in his possession. Childe also exposes the previous owner's fraud, landing him in jail.
 After the events of the Liyue Archon Quests — Yelan, an intelligence agent operating under Ningguang, takes over the teahouse as its new owner, where she uses the location as a front for her operations.
-Inazuma
+### Inazuma
 <100 years ago
 
 ~100 years ago ― To enact his revenge against the "bladesmith," Kunikuzushi masterminds the fall of the Raiden Gokaden, eradicating three of the five schools before losing interest in and abandoning his project. His revenge involved instigating a famous swordsmith, Akame Kanenaga, to betray Inazuma; because swordsmithing and the Raiden Gokaden are viewed as a cultural institution, they were under the jurisdiction of the Yashiro Commission. As a result, their inability to prevent the situation dealt a large blow to the Kamisato Clan.
@@ -932,7 +932,7 @@ An individual protested against the Vision Hunt Decree by declaring a duel befor
 The wards which suppressed Orobashi were destroyed by Orobashi fanatics with the help of Nathan, a Fatui agent who infiltrated the Watatsumi Army. This led to the Tatarigami spreading again.
 During the heat of the civil war, the Mikage Furnace began to malfunction, forcing Xavier to erect a safety dome to contain the Tatarigami. Production at Tatarasuna comes to a halt, and the evacuation order for the armory was issued.
 Chiori, an aspiring seamstress, departs Inazuma for Fontaine in a hurry.
-Sumeru
+### Sumeru
 20 years ago ― Kaveh's Father, a scholar from the Rtawahist and an employee of the Akademiya, enters the Interdarshan Championship to win the Diadem of Knowledge for his son. Sometime after entering the championship, he encounters Sachin and is influenced by his words, soon after returning home to tell his family that he is going into the desert and venturing out to Aaru Village, where supports the villagers financially and medically. He eventually comes across a caravan stuck in quicksand and dies saving them, with his family learning of his death soon after.
 Kaveh reached schooling age and enrolled into the Kshahrewar after passing the entrance exams.[Assumption 25]
 ? years ago, May 8 ― Collei is born in Sumeru with the disease of Eleazar and is given to a seer named Barnabas for treatment. Unbeknownst to her parents, however, Barnabas is an agent of the Fatui and turns Collei into a test subject for their Archon Residue experiments.
@@ -950,7 +950,7 @@ Kaveh is commissioned by Dori to design and build The Palace of Alcazarzaray. Th
 Kaveh sells his home and all of his possessions to fund 70% of the construction of the second Palace of Alcazarzaray, with Dori covering the rest. Kaveh gains his Dendro Vision after transferring his assets.
 After overspending on the project, there was still Mora to be repaid, and Dori convinces Kaveh to foot the bill, resulting in his bankruptcy and debt. Kaveh gains nationwide fame in Sumeru as a result of completing this project and Kaveh spends a fortnight in Lambad's Tavern due to his homelessness before reuniting with Alhaitham. Alhaitham invites Kaveh to move in with him after this encounter.
 Kaveh designed and built Mehrak using a machine core excavated from King Deshret's kingdom.
-Fontaine
+### Fontaine
 "The Two Musketeers Incident" - An assassin hired by Morris murdered Elisa to cover up his illegitimate relationship with her. This murder was witnessed by their children - Baptiste and Veronique - leading them to seek revenge against Morris. Twenty years later, Baptiste would pen "The Two Musketeers," a novel-turned-biography, while Veronique had trained to become a musketeer herself.
 ? years ago ― Wriothesley is adopted by a seemingly great couple who have also adopted other children.
 Later, Wriothesley would learn that the couple had only raised him, as well as their other adopted children, for the purposes of human trafficking; the children who were sold were never seen again, and those who didn't sell were simply "disposed of."
@@ -959,7 +959,7 @@ Upon learning the truth behind his "adoptive parents," he killed them and set al
 ~3 years ago ― Callas is accused of murdering Jacques, a Sinthe seller turned double agent who Callas had been working with behind the scenes to put an end to the Sinthe trade. In actuality, an unknown assassin hired by Marcel had shot and killed Jacques, and was in turn killed by Callas. Marcel then dissolved the assassin's body with water from the Primordial Sea, erasing any evidence that would have exonerated Callas.
 Rather than risk Navia's safety by testifying agains the Sinthe producers in court and provoking them, Callas chose to maintain his innocence through a duel rather than go through a trial. Before dying at the hands of Clorinde, he told her to take care of Navia, a final request which she accepted. In the event that they would try to harm Navia, Callas' associates would reveal information about Sinthe.
 ? months ago ― The Kamera is redeveloped[Assumption 27] in Fontaine and spreads to other nations.
-Natlan
+### Natlan
 Some time before the "disappearance" of Mare Jivari ― Bennett's parents, along with the rest of their adventuring team, wandered into the Mare Jivari, only to perish to the monsters within. Bennett survived and was discovered by an adventurer who took him to Mondstadt.
 ~20-30 years ago ― People who visited the Mare Jivari began to claim that an enormous, dark creature the size of a mountain began roaming the Mare Jivari. Shortly after the monster's arrival, Mare Jivari was reportedly "disappeared", being blown off Teyvat by Barbatos, after he had been given some of Istaroth's powers, to protect the rest of Teyvat from being corrupted, at the cost of several departed souls being unable to pass on. A few of these managed to merge with the local Monetoo, turning into Asha.
 A Pilgrimage of the Return of the Sacred Flame is conducted, consisting of Vichama, Mallko, Pisac and other unknown individuals.
@@ -971,17 +971,17 @@ As a child, Chasca is afflicted with a rare disease which prompts her parents to
 The Saurian Hunter Kinich eventually discovers Ajaw in a ruin and makes a contract with him, allowing him to leave his prison and accompany him in return for using his powers on a limited and restricted basis. Kinich offers his body in return for Ajaw to use upon his passing.
 Kinich later partakes in a Night Warden War alongside Ajaw. The Abyss adapts to their invasion by taking on the forms of those close to them, and coupled with their increased numbers, overwhelms the group. Kinich is also killed by the monsters, but a Dendro Vision inexplicably appears and "revives" him, allowing him to destroy the monsters with ease and resulting in their victory.
 Mavuika's plan continues to proceed as expected, with three of the six tribes having prepared their heroes to repel the Abyss — Kinich, Iansan, and Xilonen.
-Snezhnaya
+### Snezhnaya
 At most two decades ago, the Seahook Gang, a major "hidden power" in Nasha Town, disbands.
 >10 years ago, Crucabena, a Fatui Harbinger and the director of the House of the Hearth, falls in a duel against of one of her charges, Peruere. Peruere's sentence is commuted by the Tsaritsa, and she goes on to become Arlecchino, the 4th Fatui Harbinger.
 8–4 years ago ― The following events presumably occur sometime between 8–4 years ago. The events are listed in a tentative chronological order, but there is no confirmation on when exactly they occurred relative to the present.
 After running away from home in a fit of boredom, a 14-year-old Ajax (later known as Tartaglia or Childe) falls into the Abyss, where he meets a swordswoman called Skirk. She teaches him how to navigate through the Abyss, trains him to fight, and hones his ability to cause chaos around him. After spending three months there, he returns to Teyvat, where only three days had passed since his disappearance.
 The newfound havoc Ajax leaves in his wake leads his father to hand him over to the Fatui, where his uncanny prowess in battle catches the attention of Pulcinella, the 5th Harbinger. Ajax is officially inducted into the Fatui and works his way up, becoming the youngest-ever Harbinger to join their ranks.
-Khaenri'ah
+### Khaenri'ah
 >20 years ago, Peruere, a descendant of the Crimson Moon Dynasty, is taken in by the House of the Hearth. She later becomes Arlecchino, the Fourth of the Fatui Harbingers.
 ~10 years ago ― Kaeya's father takes him from Khaenri'ah to Mondstadt and abandons him near Dawn Winery for the sake of an "ancient plot," calling him their "last hope."
 During the events of Requiem of the Echoing Depths, the Traveler and Dainsleif encounter Halfdan, a Black Serpent Knight of Khaenri'ah who was cursed and transformed into a Shadowy Husk. Despite being severely eroded, he has remembered his captain Dainsleif's face and orders, and has been leading a group of fellow Black Serpents to protect hilichurls entering The Chasm for an unknown amount of time, recognizing them as Khaenri'ahn residents. Halfdan finally passes on after gaining Dainsleif's acknowledgement.
-Golden Apple Archipelago
+### Golden Apple Archipelago
 ? years or months ago ― Dongdong's father ends up on the Haar Islands. He is later saved.
 ? years or months ago ― Alice visits the Haar Islands. She decides to plan for Klee, her friends, and Diluc to enjoy a nice summer vacation.
 After the Traveler meets Paimon ― The events of Midsummer Island Adventure occur, with or without the Traveler involved.

@@ -14,7 +14,10 @@ from langchain_core.runnables import Runnable
 from .graph import build_agent_graph
 from .index import build_retriever
 from .schemas import AskRequest, AskResponse, Source, TraceStep
-from .tools import build_web_search_tool, make_search_tool, SEARCH_TOOL_NAME
+from .tools import (
+    build_web_search_tool, make_semantic_search_tool, make_metadata_search_tool,
+    SEMANTIC_SEARCH_TOOL_NAME, METADATA_SEARCH_TOOL_NAME, NO_CHUNKS_FOUND, MORE_CHUNKS_FOUND, MORE_ARGS_REQUIRED
+)
 
 
 def build_agent(corpus_path: Path, k: int = 3) -> Runnable:
@@ -30,8 +33,9 @@ def build_agent(corpus_path: Path, k: int = 3) -> Runnable:
     needs no change, because `build_agent_graph` takes the whole list.
     """
     retriever = build_retriever(corpus_path, k=k)
-    search_tool = make_search_tool(retriever)
-    tools = [search_tool]
+    search_tool = make_semantic_search_tool(retriever)
+    keyword_tool = make_metadata_search_tool(retriever)
+    tools = [search_tool, keyword_tool]
     web_search = build_web_search_tool()  # None unless TAVILY_API_KEY is set
     if web_search is not None:
         tools.append(web_search)
@@ -59,7 +63,7 @@ def answer_question(request: AskRequest, agent: Runnable) -> AskResponse:
                            `.tool_calls` is a "agent" step whose detail names the tool and
                            args; a ToolMessage is a "tools" step whose detail is its result.
       3. used_retrieval -> True if the wellness search tool appears anywhere in the trace.
-                           Match it by name: `tools.WELLNESS_SEARCH_TOOL_NAME`.
+                           Match it by name, e.g. `tools.SEMANITC_SEARCH_TOOL_NAME`.
       4. sources        -> parse the ToolMessages. Each block the tool emitted starts with
                            `[source chunk_id=<n> score=<x>]` (see tools.SOURCE_LINE), followed
                            by the chunk text. Turn each block into a Source(chunk_id, score,
@@ -79,15 +83,17 @@ def answer_question(request: AskRequest, agent: Runnable) -> AskResponse:
     used_retrieval, sources, trace = False, [], []
     for msg in result["messages"]:
         if getattr(msg, "tool_calls", None):
-            trace.append(TraceStep(node="agent", detail=f"name={msg.tool_calls[0]['name']}, args={msg.tool_calls[0]['args']}"))
+            for tc in msg.tool_calls:
+                trace.append(TraceStep(node="agent", detail=f"name={tc['name']}, args={tc['args']}"))
         elif getattr(msg, "type", None) == "tool":
-            if msg.name == SEARCH_TOOL_NAME:
+            if msg.name in [SEMANTIC_SEARCH_TOOL_NAME, METADATA_SEARCH_TOOL_NAME]:
                 used_retrieval = True
                 source_chunks = re.split(r"\n\n", msg.content)
                 for chunk in source_chunks:
+                    if chunk in [NO_CHUNKS_FOUND, MORE_CHUNKS_FOUND, MORE_ARGS_REQUIRED]:
+                        continue
                     source = re.search(r"\[source chunk_id=(\d+) score=([\d.]+)\] ([\s\S]*)", chunk)
                     sources.append(Source(chunk_id=int(source.group(1)), score=float(source.group(2)), preview=source.group(3)[:160]))
             trace.append(TraceStep(node="tool", detail=msg.content))
     
     return AskResponse(answer=result["messages"][-1].content, used_retrieval=used_retrieval, sources=sources, trace=trace)
-    # raise NotImplementedError("Write answer_question() in agent_app/service.py")
