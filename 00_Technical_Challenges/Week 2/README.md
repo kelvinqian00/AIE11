@@ -61,13 +61,13 @@ The skeleton is provided (the FastAPI app, the startup wiring, the `python -m ag
 
 ### 🚢 Ship — the graded stuff, all from the steps below
 
-- [ ] **All five stubs filled in**, so `POST /ask` returns an `AskResponse` rather than a 501
-- [ ] **Every answer's `sources` are real** — populated from the chunks the agent actually retrieved
-- [ ] **A frontend you built** (not the shipped starter page) that calls `/ask` and shows the answer + sources
-- [ ] **One augmentation**, with the same 10 questions re-run and before/after recorded
-- [ ] **A diagram** of your graph and service. Hand drawn and photographed is fine, [mermaid](https://mermaid.ai) is better
-- [ ] **`DECISIONS.md`**: your augmentation, plus the dataclass-vs-Pydantic call
-- [ ] It runs **from a clean terminal**, not just your kernel
+- [x] **All five stubs filled in**, so `POST /ask` returns an `AskResponse` rather than a 501
+- [x] **Every answer's `sources` are real** — populated from the chunks the agent actually retrieved
+- [x] **A frontend you built** (not the shipped starter page) that calls `/ask` and shows the answer + sources
+- [x] **One augmentation**, with the same 10 questions re-run and before/after recorded
+- [x] **A diagram** of your graph and service. Hand drawn and photographed is fine, [mermaid](https://mermaid.ai) is better
+- [x] **`DECISIONS.md`**: your augmentation, plus the dataclass-vs-Pydantic call
+- [x] It runs **from a clean terminal**, not just your kernel
 
 ### 📤 Share
 
