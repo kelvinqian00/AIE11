@@ -120,7 +120,8 @@ def make_semantic_search_tool(retriever: BaseRetriever) -> BaseTool:
             The retrieved chunks, annotated with their chunk ID and similarity search score,
             or \"NO CHUNKS FOUND.\" if no chunks can be retrieved.
         """
-        chunks_and_scores = retriever.vectorstore.similarity_search_with_score(query)
+        k = retriever.search_kwargs["k"]
+        chunks_and_scores = retriever.vectorstore.similarity_search_with_score(query, k=k)
         if not chunks_and_scores:
             return NO_CHUNKS_FOUND
         else:
