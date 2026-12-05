@@ -25,6 +25,16 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from deepagents import create_deep_agent
+from deepagents.backends import FilesystemBackend
+from deepagents.middleware import SkillsMiddleware
+from langchain.agents.middleware import (
+    TodoListMiddleware,
+    SummarizationMiddleware,
+    ContextEditingMiddleware,
+    ClearToolUsesEdit,
+)
+
 from .knowledge import make_guide_tool
 from .memory import build_store, make_memory_tools
 from .models import coordinator_model, make_backend, worker_model
@@ -71,7 +81,14 @@ def build_middleware(worker) -> list:
         loop. Copy the stack from Deep Agents Task 6 and pick your own
         ``trigger`` / ``keep`` numbers - then justify them in DECISIONS.md.
     """
-    raise NotImplementedError("agent.py: implement build_middleware (Pillars ①②)")
+    skills_backend = FilesystemBackend(root_dir=SKILLS_DIR, virtual_mode=True)
+    return [
+        TodoListMiddleware(),
+        SummarizationMiddleware(model=worker, trigger=("tokens", 6000), keep=("messages", 10)),
+        ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=6000, keep=3)]),
+        SkillsMiddleware(backend=skills_backend, sources=[""]),
+    ]
+    # raise NotImplementedError("agent.py: implement build_middleware (Pillars ①②)")
 
 
 def build_wellness_agent(user_id: str = "sam"):
@@ -102,4 +119,15 @@ def build_wellness_agent(user_id: str = "sam"):
         only through the two memory tools that close over it, so build the store
         once here and pass its tools in ``tools=``.
     """
-    raise NotImplementedError("agent.py: implement build_wellness_agent (capstone)")
+    tools = [make_guide_tool()] + make_memory_tools(build_store(), user_id)
+    return create_deep_agent(
+        model=coordinator_model(),
+        backend=make_backend(),
+        tools=tools,
+        subagents=build_specialists(worker_model(), tools=[]),
+        skills=[SKILLS_DIR],
+        middleware=build_middleware(worker_model()),
+        system_prompt=SYSTEM_PROMPT,
+    )
+
+    # raise NotImplementedError("agent.py: implement build_wellness_agent (capstone)")

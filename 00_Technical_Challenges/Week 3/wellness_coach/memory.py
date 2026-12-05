@@ -20,6 +20,9 @@ from __future__ import annotations
 
 from langgraph.store.memory import InMemoryStore
 
+from langchain_openai import OpenAIEmbeddings
+from langchain_core.tools import tool
+
 EMBED_MODEL = "text-embedding-3-small"
 EMBED_DIMS = 1536
 
@@ -42,7 +45,9 @@ def build_store() -> InMemoryStore:
         the core challenge (one run, many conversations); making it survive a
         restart - SqliteStore / PostgresStore - is the headline Step 4 swap.
     """
-    raise NotImplementedError("memory.py: implement build_store (Pillar ④)")
+    embeddings = OpenAIEmbeddings(model=EMBED_MODEL)
+    return InMemoryStore(index={"embed": embeddings, "dims": EMBED_DIMS})
+    # raise NotImplementedError("memory.py: implement build_store (Pillar ④)")
 
 
 def make_memory_tools(store: InMemoryStore, user_id: str) -> list:
@@ -71,5 +76,39 @@ def make_memory_tools(store: InMemoryStore, user_id: str) -> list:
         fine key); ``store.search(namespace, query=..., limit=...)`` to recall -
         each hit's ``.value["text"]`` is what you stored. This is Deep Agents
         Task 8's ``remember_fact`` / ``recall_facts``, scoped to ``user_id``.
-    """
-    raise NotImplementedError("memory.py: implement make_memory_tools (Pillar ④)")
+    """    
+    @tool
+    def remember_preference(preference: str) -> str:
+        """
+        Tool to save one durable fact about the user (e.g. a goal, constraint,
+        injury, allergy, or preference) under this user's namespace. Returns a
+        confirmation string.
+
+        Args:
+            preference: The fact to remember about the user.
+        """
+        import uuid
+
+        ns = (user_id, "preferences")
+        uuid = uuid.uuid4()
+        store.put(ns, uuid, {"text": preference})
+        return "Preference has been stored."
+        # raise NotImplementedError("remember_preference body not yet filled")
+
+    @tool
+    def recall_preferences(query: str) -> str:
+        """
+        Tool to search the user's namespace and return what relates to the query.
+
+        Args:
+            query: The query string to search for in the user's preferences.
+        """
+        ns = (user_id, "preferences")
+        results = store.search(ns, query=query, limit=5)
+        if not results:
+            return "No preferences yet."
+        return "\n".join(hit.value["text"] for hit in results)
+        # raise NotImplementedError("recall_preference body not yet filled")
+
+    return [remember_preference, recall_preferences]
+    # raise NotImplementedError("memory.py: implement make_memory_tools (Pillar ④)")
