@@ -23,6 +23,8 @@ Reference: Deep Agents notebook, Task 2 (TodoListMiddleware), Task 6
 
 from __future__ import annotations
 
+import shutil
+
 from pathlib import Path
 
 from deepagents import create_deep_agent
@@ -119,6 +121,9 @@ def build_wellness_agent(user_id: str = "sam"):
         only through the two memory tools that close over it, so build the store
         once here and pass its tools in ``tools=``.
     """
+    # Need to move the skills to the workspace for the backend to be able to read them
+    shutil.copytree("./skills", "./workspace/skills", dirs_exist_ok=True)
+
     tools = [make_guide_tool()] + make_memory_tools(build_store(), user_id)
     return create_deep_agent(
         model=coordinator_model(),
