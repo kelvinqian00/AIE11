@@ -7,9 +7,7 @@ decisions you made across the whole bootcamp.
 
 ## Harness, week 3
 
-To keep with the Genshin Impact theme of my assignments, I decided to change the wellness coach into a Genshin Impact coach, to help both new and veteran players. I copied a new player tutorial from Keqingmains ([link](https://keqingmains.com/misc/newbie-guide/)) to replace `HealthWellnessGuide.txt`.
-
-**Note:** The new player tutorial from Keqingmains ([link](https://keqingmains.com/misc/newbie-guide/)) that I used to replace `HealthWellnessGuide.txt` is _not_ licensed under Creative Commons, so to remain on the legal safe side I did not commit the tutorial text to the public repo.
+To keep with the Genshin Impact theme of my assignments, I decided to change the wellness coach into a Genshin Impact coach, to help both new and veteran players.
 
 I tested two different scenarios: A completely new player (Sam) and a returning veteran player (Vanessa).
 
@@ -40,18 +38,21 @@ I tested two different scenarios: A completely new player (Sam) and a returning 
 
 **What I changed**
 
-> One sentence. Your Step 4 augmentation (durable store, a tool/web-call budget,
-> a checkpointer for short-term memory, a real retriever, the `mda` CLI, …).
+Tightening up the subagents by refining their and the coordinating agent's prompts and making the skills specific to them; I also did a bit of query-improving by using a different kind of corpus and narrowing the query to its structure.
+
+Note: The new GenshinGuide.txt file I added was modified from the [genshin-guide](https://github.com/DwytMCL/genshin-guide) repo by DwytMCL.
 
 **Why**
 
-> Which of your test interactions it fixed, and the before/after - not a mood, an
-> observation. ("Before: on a restart the coach re-asked my allergy. After: it
-> recalled it from SQLite.")
+One of the biggest issues I was facing was both subagents and the corpus not being used. With the subagents, the coordinator would often (though not always) do the task the subagents were supposed to do.
+
+With Claude Code's help, I was able to refine the subagents by a. removing the skills from the top-level agent and b. removing the delegation specifics from the top-level system prompt, since according to Claude they were pulling it away from the subagents' desire to do their tasks.
+
+As for the corpus, I initially had a regular text-base corpus (specifically [this new player tutorial from Keqingmains](https://keqingmains.com/misc/newbie-guide/)), but it never got searched, since the model had enough knowledge of basic Genshin gameplay in its training data.
 
 **What would change my mind**
 
-> The condition under which you would undo it.
+I would undo it if after additional testing, we saw that the increased frequency of subagent delegation was just a mirage and that there was effectively no change. I would also consider changing it if it makes the coordinator worse (and I did notice that it stopped writing plan documents as often).
 
 ---
 
@@ -66,3 +67,5 @@ version.
 > explicit routed team, and where - if anywhere - would the routed version have been the
 > better call? (If you built the supervisor version as your augmentation, answer it the
 > other way round.)
+
+If I'm understanding correctly, routing to specialists is far more deterministic. Spawning subagents means that the coordinator would not need to spawn if there is no need for their functionality (e.g. if the user already has characters built and just wants to get through the quests).
