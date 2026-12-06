@@ -1,0 +1,423 @@
+ARLECCHINO
+Arlecchino is a 5 star Pyro Main DPS who is considered SS tier.
+They use a Polearm and their best weapons are Crimson Moon's Semblance, Primordial Jade Winged-Spear, and White Tassel (F2P).
+Their best artifact sets are Fragment of Harmonic Whimsy (4pc) and Gladiator's Finale (4pc).
+Their artifact main stats should be ATK% for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Vape (Yelan/Bennett) and Overload (Chevreuse/Fischl).
+
+LYNEY
+Lyney is a 5 star Pyro Main DPS who is considered S tier.
+They use a Bow and their best weapons are The First Great Magic, Aqua Simulacra, and Prototype Crescent (F2P).
+Their best artifact sets are Marechaussee Hunter (4pc).
+Their artifact main stats should be ATK% for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and ER.
+Their best teams include Mono Pyro (Xiangling/Bennett/Kazuha).
+
+HU TAO
+Hu Tao is a 5 star Pyro Main DPS who is considered S tier.
+They use a Polearm and their best weapons are Staff of Homa, Dragon's Bane, and White Tassel (F2P).
+Their best artifact sets are Crimson Witch (4pc) and Marechaussee Hunter (4pc w/ Furina).
+Their artifact main stats should be HP% / EM for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, EM, and HP%.
+Their best teams include Double Hydro (Yelan/Xingqiu/Zhongli) and Plunge (Xianyun/Furina).
+
+YOIMIYA
+Yoimiya is a 5 star Pyro Main DPS who is considered A tier.
+They use a Bow and their best weapons are Thundering Pulse, Rust, and Slingshot (F2P).
+Their best artifact sets are Shimenawa's Reminiscence (4pc).
+Their artifact main stats should be ATK% for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Vape (Yelan/Zhongli/Yun Jin) and Overload (Chevreuse).
+
+XIANGLING
+Xiangling is a 4 star Pyro Sub-DPS who is considered SS tier.
+They use a Polearm and their best weapons are The Catch (F2P), Engulfing Lightning, and Dragon's Bane.
+Their best artifact sets are Emblem of Severed Fate (4pc).
+Their artifact main stats should be ER / EM for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be ER, CRIT, and EM.
+Their best teams include National, International, and Mono Pyro.
+
+BENNETT
+Bennett is a 4 star Pyro Buffer/Healer who is considered SS tier.
+They use a Sword and their best weapons are Aquila Favonia, Sapwood Blade (F2P), and Mistplitter.
+Their best artifact sets are Noblesse Oblige (4pc).
+Their artifact main stats should be ER / HP% for sands, HP% for goblet, and Healing/HP% for circlet.
+Their artifact substats should be ER and HP%.
+Their best teams include Universal Support.
+
+GAMING
+Gaming is a 4 star Pyro Main DPS who is considered A tier.
+They use a Claymore and their best weapons are Serpent Spine, Rainslasher, and Mailed Flower (F2P).
+Their best artifact sets are Marechaussee Hunter (4pc) and Crimson Witch (4pc).
+Their artifact main stats should be EM / ATK% for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, EM, and ATK%.
+Their best teams include Plunge Vape (Xianyun/Furina).
+
+KLEE
+Klee is a 5 star Pyro Main DPS who is considered B tier.
+They use a Catalyst and their best weapons are Lost Prayer, Widsith, and Dodoco Tales.
+Their best artifact sets are Crimson Witch (4pc) and 2pc ATK / 2pc Pyro.
+Their artifact main stats should be ATK% for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Mono Pyro and Vape.
+
+DILUC
+Diluc is a 5 star Pyro Main DPS who is considered B tier.
+They use a Claymore and their best weapons are Wolf's Gravestone, Serpent Spine, and Mailed Flower.
+Their best artifact sets are Crimson Witch (4pc).
+Their artifact main stats should be ATK% / EM for sands, Pyro DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, EM, and ATK%.
+Their best teams include Plunge (Xianyun) and Vape.
+
+CHEVREUSE
+Chevreuse is a 4 star Pyro Support who is considered S tier.
+They use a Polearm and their best weapons are Rightful Reward (F2P), Favonius Lance, and Black Tassel.
+Their best artifact sets are Noblesse Oblige (4pc) and Song of Days Past (4pc).
+Their artifact main stats should be HP% / ER for sands, HP% for goblet, and HP% / Healing for circlet.
+Their artifact substats should be HP%, ER, and CRIT (Fav).
+Their best teams include Overload Specialist (Raiden/Yae/Arlecchino).
+
+NEUVILLETTE
+Neuvillette is a 5 star Hydro Main DPS who is considered SS tier.
+They use a Catalyst and their best weapons are Tome of the Eternal Flow and Prototype Amber (F2P).
+Their best artifact sets are Marechaussee Hunter (4pc).
+Their artifact main stats should be HP% for sands, Hydro/HP% for goblet, and CRIT/HP% for circlet.
+Their artifact substats should be HP%, CRIT, and ER.
+Their best teams include Hypercarry (Furina/Kazuha/Baizhu).
+
+FURINA
+Furina is a 5 star Hydro Sub-DPS/Buffer who is considered SS tier.
+They use a Sword and their best weapons are Splendor, Festering Desire, and Fleuve Cendre (F2P).
+Their best artifact sets are Golden Troupe (4pc).
+Their artifact main stats should be HP%/ER for sands, HP%/Hydro for goblet, and CRIT/HP% for circlet.
+Their artifact substats should be CRIT, ER, and HP%.
+Their best teams include Universal Buffer.
+
+YELAN
+Yelan is a 5 star Hydro Sub-DPS who is considered SS tier.
+They use a Bow and their best weapons are Aqua Simulacra and Favonius Warbow (F2P).
+Their best artifact sets are Emblem of Severed Fate (4pc).
+Their artifact main stats should be HP%/ER for sands, Hydro for goblet, and CRIT/HP% for circlet.
+Their artifact substats should be CRIT, HP%, and ER.
+Their best teams include Double Hydro and Vape Support.
+
+XINGQIU
+Xingqiu is a 4 star Hydro Sub-DPS who is considered SS tier.
+They use a Sword and their best weapons are Sacrificial Sword and Favonius Sword.
+Their best artifact sets are Emblem of Severed Fate (4pc).
+Their artifact main stats should be ATK%/ER for sands, Hydro for goblet, and CRIT for circlet.
+Their artifact substats should be ER, CRIT, and ATK%.
+Their best teams include National, Taser, and Hyperbloom.
+
+KOKOMI
+Kokomi is a 5 star Hydro Healer/Driver who is considered S tier.
+They use a Catalyst and their best weapons are Thrilling Tales (F2P) and Prototype Amber (F2P).
+Their best artifact sets are Ocean-Hued Clam and Tenacity.
+Their artifact main stats should be HP% for sands, HP%/Hydro for goblet, and Healing for circlet.
+Their artifact substats should be HP% and ER.
+Their best teams include Freeze and Nilou Bloom.
+
+NILOU
+Nilou is a 5 star Hydro Bloom Support who is considered S tier.
+They use a Sword and their best weapons are Key of Khaj-Nisut, Iron Sting (F2P), and Dockhand.
+Their best artifact sets are 2pc HP% / 2pc HP%.
+Their artifact main stats should be HP% for sands, HP% for goblet, and HP% for circlet.
+Their artifact substats should be HP%, EM, and ER.
+Their best teams include Superbloom (Nahida/Kokomi/Dendro).
+
+AYATO
+Ayato is a 5 star Hydro Main DPS who is considered A tier.
+They use a Sword and their best weapons are Haran Geppaku Futsu, Jade Cutter, and Amenoma (F2P).
+Their best artifact sets are Echoes of an Offering and Heart of Depth.
+Their artifact main stats should be ATK% for sands, Hydro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and ER.
+Their best teams include Soup (Bennett/Kazuha/Fischl) and Hyperbloom.
+
+TARTAGLIA
+Tartaglia (aka. Childe) is a 5 star Hydro Main DPS who is considered S tier.
+They use a Bow and their best weapons are Polar Star, Thundering Pulse, and The Stringless.
+Their best artifact sets are Nymph's Dream (4pc) and Heart of Depth (4pc).
+Their artifact main stats should be ATK% for sands, Hydro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include International (Xiangling/Bennett/Kazuha).
+
+MUALANI
+Mualani is a 5 star Hydro Main DPS who is considered S tier.
+They use a Catalyst and their best weapons are Surf's Up and Ring of Yaxche (F2P).
+Their best artifact sets are Obsidian Codex (4pc).
+Their artifact main stats should be HP% for sands, Hydro for goblet, and CRIT/HP% for circlet.
+Their artifact substats should be HP%, CRIT, and EM.
+Their best teams include Vape (Xiangling/Kazuha).
+
+NAHIDA
+Nahida is a 5 star Dendro Sub-DPS/Support who is considered SS tier.
+They use a Catalyst and their best weapons are Thousand Floating Dreams and Magic Guide (F2P).
+Their best artifact sets are Deepwood Memories (4pc).
+Their artifact main stats should be EM for sands, EM/Dendro for goblet, and EM/CRIT for circlet.
+Their artifact substats should be EM, CRIT, and ER.
+Their best teams include Hyperbloom, Aggravate, and Bloom.
+
+ALHAITHAM
+Alhaitham is a 5 star Dendro Main DPS who is considered SS tier.
+They use a Sword and their best weapons are Light of Foliar Incision and Iron Sting (F2P).
+Their best artifact sets are Gilded Dreams (4pc).
+Their artifact main stats should be EM for sands, Dendro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, EM, and ER.
+Their best teams include Quickbloom (Furina/Kuki) and Spread.
+
+BAIZHU
+Baizhu is a 5 star Dendro Healer/Shielder who is considered S tier.
+They use a Catalyst and their best weapons are Jadefall's Splendor and Prototype Amber (F2P).
+Their best artifact sets are Deepwood Memories (4pc) and Ocean-Hued Clam.
+Their artifact main stats should be HP%/ER for sands, HP% for goblet, and HP% for circlet.
+Their artifact substats should be HP% and ER.
+Their best teams include Cyno Aggravate and Neuvillette Teams.
+
+KINICH
+Kinich is a 5 star Dendro Main DPS who is considered S tier.
+They use a Claymore and their best weapons are Fang of the Mountain King and Earth Shaker (F2P).
+Their best artifact sets are Obsidian Codex (4pc).
+Their artifact main stats should be ATK% for sands, Dendro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Burning (Emilie) and Burgeon.
+
+EMILIE
+Emilie is a 5 star Dendro Sub-DPS who is considered S tier.
+They use a Polearm and their best weapons are Lumidouce Elegy and Missive Windspear.
+Their best artifact sets are Unfinished Reverie (4pc).
+Their artifact main stats should be ATK% for sands, Dendro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and ER.
+Their best teams include Burning (Kinich/Lyney) and Burnmelt.
+
+TIGHNARI
+Tighnari is a 5 star Dendro Quickswap DPS who is considered A tier.
+They use a Bow and their best weapons are Hunter's Path and Slingshot (F2P).
+Their best artifact sets are Wanderer's Troupe (4pc) and Gilded Dreams.
+Their artifact main stats should be EM/ATK% for sands, Dendro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, EM, and ATK%.
+Their best teams include Spread (Yae Miko/Fischl/Zhongli).
+
+YAOYAO
+Yaoyao is a 4 star Dendro Healer who is considered A tier.
+They use a Polearm and their best weapons are Favonius Lance and Black Tassel.
+Their best artifact sets are Deepwood Memories (4pc).
+Their artifact main stats should be HP%/ER for sands, HP% for goblet, and Healing/CRIT for circlet.
+Their artifact substats should be HP% and ER.
+Their best teams include Aggravate and Nilou Bloom.
+
+RAIDEN SHOGUN
+Raiden Shogun is a 5 star Electro DPS/Battery who is considered SS tier.
+They use a Polearm and their best weapons are Engulfing Lightning and The Catch (F2P).
+Their best artifact sets are Emblem of Severed Fate (4pc).
+Their artifact main stats should be ER for sands, Electro/ATK% for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ER, and ATK%.
+Their best teams include Rational, Hypercarry, and Hyperbloom (EM Build).
+
+CLORINDE
+Clorinde is a 5 star Electro Main DPS who is considered S tier.
+They use a Sword and their best weapons are Absolution and Finale of the Deep (F2P).
+Their best artifact sets are Fragment of Harmonic Whimsy (4pc).
+Their artifact main stats should be ATK% for sands, Electro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Aggravate (Fischl/Nahida) and Overload.
+
+YAE MIKO
+Yae Miko is a 5 star Electro Sub-DPS who is considered S tier.
+They use a Catalyst and their best weapons are Kagura's Verity and Widsith.
+Their best artifact sets are Golden Troupe (4pc) and Gilded Dreams (4pc).
+Their artifact main stats should be ATK%/EM for sands, Electro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Aggravate (Tighnari) and Spread.
+
+KUKI SHINOBU
+Kuki Shinobu is a 4 star Electro Healer/Trigger who is considered S tier.
+They use a Sword and their best weapons are Freedom-Sworn and Iron Sting (F2P).
+Their best artifact sets are Gilded Dreams (4pc) and Flower of Paradise Lost.
+Their artifact main stats should be EM for sands, EM for goblet, and EM for circlet.
+Their artifact substats should be EM and HP%.
+Their best teams include Hyperbloom (Essential).
+
+FISCHL
+Fischl is a 4 star Electro Sub-DPS who is considered SS tier.
+They use a Bow and their best weapons are Polar Star and Stringless.
+Their best artifact sets are Golden Troupe (4pc).
+Their artifact main stats should be ATK% for sands, Electro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Aggravate and Taser.
+
+CYNO
+Cyno is a 5 star Electro Main DPS who is considered A tier.
+They use a Polearm and their best weapons are Staff of the Scarlet Sands and White Tassel (F2P).
+Their best artifact sets are Gilded Dreams (4pc) and Thundering Fury (4pc).
+Their artifact main stats should be EM for sands, Electro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, EM, and ER.
+Their best teams include Quickbloom (Furina/Baizhu/Nahida).
+
+KEQING
+Keqing is a 5 star Electro Main DPS who is considered A tier.
+They use a Sword and their best weapons are Mistsplitter and Lion's Roar.
+Their best artifact sets are Thundering Fury (4pc).
+Their artifact main stats should be ATK% for sands, Electro for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Aggravate (Fischl/Nahida/Kazuha).
+
+SETHOS
+Sethos is a 4 star Electro Main DPS who is considered B tier.
+They use a Bow and their best weapons are Hunter's Path and Slingshot (F2P).
+Their best artifact sets are Wanderer's Troupe (4pc).
+Their artifact main stats should be EM for sands, Electro for goblet, and CRIT for circlet.
+Their artifact substats should be EM, CRIT, and ER.
+Their best teams include Aggravate.
+
+KAZUHA
+Kazuha is a 5 star Anemo Buffer who is considered SS tier.
+They use a Sword and their best weapons are Freedom-Sworn, Iron Sting (F2P), and Favonius.
+Their best artifact sets are Viridescent Venerer (4pc).
+Their artifact main stats should be EM for sands, EM for goblet, and EM for circlet.
+Their artifact substats should be EM and ER.
+Their best teams include Universal Support.
+
+XIANYUN
+Xianyun is a 5 star Anemo Healer/Plunge who is considered S tier.
+They use a Catalyst and their best weapons are Crane's Echoing Call and Oathsworn Eye.
+Their best artifact sets are Song of Days Past (4pc) and Viridescent Venerer (4pc).
+Their artifact main stats should be ATK%/ER for sands, ATK% for goblet, and ATK%/Healing for circlet.
+Their artifact substats should be ATK% and ER.
+Their best teams include Plunge (Xiao/Diluc/Gaming).
+
+XIAO
+Xiao is a 5 star Anemo Main DPS who is considered A tier.
+They use a Polearm and their best weapons are PJWS, Homa, and Missive Windspear.
+Their best artifact sets are Vermillion Hereafter (4pc) and Marechaussee Hunter.
+Their artifact main stats should be ATK% for sands, Anemo for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and ER.
+Their best teams include FFXX (Furina/Faruzan/Xianyun).
+
+WANDERER
+Wanderer is a 5 star Anemo Main DPS who is considered A tier.
+They use a Catalyst and their best weapons are Tulaytullah's Remembrance and Widsith.
+Their best artifact sets are Desert Pavilion Chronicle (4pc).
+Their artifact main stats should be ATK% for sands, Anemo for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and Speed.
+Their best teams include Hyper (Faruzan/Bennett/Zhongli).
+
+VENTI
+Venti is a 5 star Anemo Sub-DPS/CC who is considered A tier.
+They use a Bow and their best weapons are Elegy for the End and Stringless.
+Their best artifact sets are Viridescent Venerer (4pc).
+Their artifact main stats should be EM/ATK% for sands, Anemo/EM for goblet, and CRIT/EM for circlet.
+Their artifact substats should be ER, EM, and CRIT.
+Their best teams include Morgana (Ganyu) and Small Mob Content.
+
+FARUZAN
+Faruzan is a 4 star Anemo Anemo Buffer who is considered S tier.
+They use a Bow and their best weapons are Elegy and Favonius Warbow.
+Their best artifact sets are Tenacity (4pc) and Noblesse.
+Their artifact main stats should be ER for sands, Anemo/ATK for goblet, and CRIT for circlet.
+Their artifact substats should be ER and CRIT (Fav).
+Their best teams include Xiao/Wanderer Support.
+
+JEAN
+Jean is a 5 star Anemo Healer who is considered A tier.
+They use a Sword and their best weapons are Favonius Sword and Amenoma.
+Their best artifact sets are Viridescent Venerer (4pc).
+Their artifact main stats should be ATK%/ER for sands, Anemo/ATK% for goblet, and CRIT/Healing for circlet.
+Their artifact substats should be ER, ATK%, and CRIT.
+Their best teams include Furina Teams and Sunfire.
+
+SUCROSE
+Sucrose is a 4 star Anemo Buffer/Driver who is considered A tier.
+They use a Catalyst and their best weapons are Sacrificial Fragments.
+Their best artifact sets are Viridescent Venerer (4pc).
+Their artifact main stats should be EM for sands, EM for goblet, and EM for circlet.
+Their artifact substats should be EM and ER.
+Their best teams include National and Taser.
+
+WRIOTHESLEY
+Wriothesley is a 5 star Cryo Main DPS who is considered S tier.
+They use a Catalyst and their best weapons are Cashflow Supervision and Flowing Purity (F2P).
+Their best artifact sets are Marechaussee Hunter (4pc).
+Their artifact main stats should be ATK% for sands, Cryo for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Melt (Xiangling) and Burnmelt (Emilie).
+
+AYAKA
+Ayaka is a 5 star Cryo Main DPS who is considered S tier.
+They use a Sword and their best weapons are Mistsplitter and Amenoma (F2P).
+Their best artifact sets are Blizzard Strayer (4pc).
+Their artifact main stats should be ATK% for sands, Cryo for goblet, and CRIT DMG for circlet.
+Their artifact substats should be CRIT DMG, ATK%, and ER.
+Their best teams include Freeze (Shenhe/Kazuha/Kokomi).
+
+GANYU
+Ganyu is a 5 star Cryo Main DPS who is considered A tier.
+They use a Bow and their best weapons are Amos Bow and Hamayumi (F2P).
+Their best artifact sets are Wanderer's Troupe (Melt) and Blizzard Strayer (Freeze).
+Their artifact main stats should be ATK%/EM for sands, Cryo for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and EM.
+Their best teams include Melt and Freeze.
+
+SHENHE
+Shenhe is a 5 star Cryo Cryo Buffer who is considered S tier.
+They use a Polearm and their best weapons are Calamity Queller and Favonius Lance.
+Their best artifact sets are Noblesse Oblige and 2pc ATK / 2pc ATK.
+Their artifact main stats should be ATK% for sands, ATK% for goblet, and ATK% for circlet.
+Their artifact substats should be ER, ATK%, and CRIT (Fav).
+Their best teams include Ayaka/Wrio Support.
+
+CHARLOTTE
+Charlotte is a 4 star Cryo Healer who is considered A tier.
+They use a Catalyst and their best weapons are Favonius Codex.
+Their best artifact sets are Noblesse Oblige and Tenacity.
+Their artifact main stats should be ER for sands, ATK% for goblet, and Healing/CRIT for circlet.
+Their artifact substats should be ER and ATK%.
+Their best teams include Furina Freeze Teams.
+
+EULA
+Eula is a 5 star Cryo Physical DPS who is considered B tier.
+They use a Claymore and their best weapons are Song of Broken Pines and Snow-Tombed Starsilver.
+Their best artifact sets are Pale Flame (4pc).
+Their artifact main stats should be ATK% for sands, Phys DMG for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and ER.
+Their best teams include Superconduct (Raiden/Rosaria/Bennett).
+
+NAVIA
+Navia is a 5 star Geo Main DPS who is considered S tier.
+They use a Claymore and their best weapons are Verdict, Serpent Spine, and Mega Magic Sword (F2P).
+Their best artifact sets are Nighttime Whispers (4pc).
+Their artifact main stats should be ATK% for sands, Geo for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, ATK%, and ER.
+Their best teams include Double Geo (Zhongli/Bennett/Xiangling).
+
+ZHONGLI
+Zhongli is a 5 star Geo Shielder who is considered SS tier.
+They use a Polearm and their best weapons are Black Tassel (F2P) and Favonius Lance.
+Their best artifact sets are Tenacity of the Millelith (4pc).
+Their artifact main stats should be HP% for sands, HP% for goblet, and HP% for circlet.
+Their artifact substats should be HP% and CRIT (Fav).
+Their best teams include Universal Shielder.
+
+CHIORI
+Chiori is a 5 star Geo Sub-DPS who is considered S tier.
+They use a Sword and their best weapons are Uraku Misugiri and Harbinger of Dawn (F2P).
+Their best artifact sets are Golden Troupe (4pc) and Husk of Opulent Dreams.
+Their artifact main stats should be DEF% for sands, Geo for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, DEF%, and ATK%.
+Their best teams include Geo Teams (Itto/Navia).
+
+ITTO
+Itto is a 5 star Geo Main DPS who is considered A tier.
+They use a Claymore and their best weapons are Redhorn Stonethresher and Whiteblind (F2P).
+Their best artifact sets are Husk of Opulent Dreams (4pc).
+Their artifact main stats should be DEF% for sands, Geo for goblet, and CRIT for circlet.
+Their artifact substats should be CRIT, DEF%, and ER.
+Their best teams include Mono Geo (Gorou/Albedo/Zhongli).
+
+ALBEDO
+Albedo is a 5 star Geo Sub-DPS who is considered A tier.
+They use a Sword and their best weapons are Cinnabar Spindle and Harbinger of Dawn.
+Their best artifact sets are Husk of Opulent Dreams (4pc) and Golden Troupe.
+Their artifact main stats should be DEF% for sands, Geo for goblet, and CRIT for circlet.
+Their artifact substats should be DEF% and CRIT.
+Their best teams include Mono Geo and Hu Tao Double Geo.

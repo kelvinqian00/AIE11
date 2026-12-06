@@ -42,7 +42,7 @@ from .memory import build_store, make_memory_tools
 from .models import coordinator_model, make_backend, worker_model
 from .subagents import build_specialists
 
-SKILLS_DIR = str((Path(__file__).parent.parent / "skills").absolute())
+# SKILLS_DIR = str((Path(__file__).parent.parent / "skills").absolute())
 
 # SYSTEM_PROMPT = """You are the Pocket Wellness Coach - a deep agent running a \
 # 30-Day Wellness Challenge for the user.
@@ -71,8 +71,8 @@ WORKFLOW for any non-trivial request:
 
 1. recall_preferences to load what you already know about the user.
 2. write_todos to lay out the steps, and keep it updated as you work.
-3. Delegate domain work to your specialists via the task tool instead of doing
-   it all yourself.
+3. Delegate domain work to your specialists, like wish planning or character building,
+   via the task tool instead of doing it all yourself.
 4. Follow a skill's SKILL.md when the request matches one.
 5. Offload long outputs - the 30-day plan, each daily check-in, the weekly
    report - to their own files in the workspace so the chat stays focused.
@@ -103,12 +103,10 @@ def build_middleware(worker) -> list:
         loop. Copy the stack from Deep Agents Task 6 and pick your own
         ``trigger`` / ``keep`` numbers - then justify them in DECISIONS.md.
     """
-    skills_backend = FilesystemBackend(root_dir=SKILLS_DIR, virtual_mode=True)
     return [
         TodoListMiddleware(),
         SummarizationMiddleware(model=worker, trigger=("tokens", 6000), keep=("messages", 10)),
         ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=6000, keep=3)]),
-        SkillsMiddleware(backend=skills_backend, sources=[""]),
     ]
     # raise NotImplementedError("agent.py: implement build_middleware (Pillars ①②)")
 
@@ -144,13 +142,14 @@ def build_wellness_agent(user_id: str = "sam"):
     # Need to move the skills to the workspace for the backend to be able to read them
     shutil.copytree("./skills", "./workspace/skills", dirs_exist_ok=True)
 
-    tools = [make_guide_tool()] + make_memory_tools(build_store(), user_id)
+    guide_tool = make_guide_tool()
+    tools = [] + make_memory_tools(build_store(), user_id)
     return create_deep_agent(
         model=coordinator_model(),
         backend=make_backend(),
         tools=tools,
-        subagents=build_specialists(worker_model(), tools=[]),
-        skills=[SKILLS_DIR],
+        subagents=build_specialists(worker_model(), tools=[guide_tool]),
+        # skills=[SKILLS_DIR],
         middleware=build_middleware(worker_model()),
         system_prompt=SYSTEM_PROMPT,
     )

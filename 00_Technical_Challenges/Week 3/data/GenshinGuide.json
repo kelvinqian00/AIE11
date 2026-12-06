@@ -1,0 +1,1593 @@
+[
+  {
+    "id": "arlecchino",
+    "name": "Arlecchino",
+    "rarity": 5,
+    "element": "Pyro",
+    "role": "Main DPS",
+    "tier": "SS",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Crimson Moon's Semblance",
+      "Primordial Jade Winged-Spear",
+      "White Tassel (F2P)"
+    ],
+    "artifacts": [
+      "Fragment of Harmonic Whimsy (4pc)",
+      "Gladiator's Finale (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Vape (Yelan/Bennett)",
+      "Overload (Chevreuse/Fischl)"
+    ]
+  },
+  {
+    "id": "lyney",
+    "name": "Lyney",
+    "rarity": 5,
+    "element": "Pyro",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "The First Great Magic",
+      "Aqua Simulacra",
+      "Prototype Crescent (F2P)"
+    ],
+    "artifacts": [
+      "Marechaussee Hunter (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "Mono Pyro (Xiangling/Bennett/Kazuha)"
+    ]
+  },
+  {
+    "id": "hutao",
+    "name": "Hu Tao",
+    "rarity": 5,
+    "element": "Pyro",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Staff of Homa",
+      "Dragon's Bane",
+      "White Tassel (F2P)"
+    ],
+    "artifacts": [
+      "Crimson Witch (4pc)",
+      "Marechaussee Hunter (4pc w/ Furina)"
+    ],
+    "mainStats": {
+      "sands": "HP% / EM",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "EM",
+      "HP%"
+    ],
+    "teams": [
+      "Double Hydro (Yelan/Xingqiu/Zhongli)",
+      "Plunge (Xianyun/Furina)"
+    ]
+  },
+  {
+    "id": "yoimiya",
+    "name": "Yoimiya",
+    "rarity": 5,
+    "element": "Pyro",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Thundering Pulse",
+      "Rust",
+      "Slingshot (F2P)"
+    ],
+    "artifacts": [
+      "Shimenawa's Reminiscence (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Vape (Yelan/Zhongli/Yun Jin)",
+      "Overload (Chevreuse)"
+    ]
+  },
+  {
+    "id": "xiangling",
+    "name": "Xiangling",
+    "rarity": 4,
+    "element": "Pyro",
+    "role": "Sub-DPS",
+    "tier": "SS",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "The Catch (F2P)",
+      "Engulfing Lightning",
+      "Dragon's Bane"
+    ],
+    "artifacts": [
+      "Emblem of Severed Fate (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ER / EM",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "ER",
+      "CRIT",
+      "EM"
+    ],
+    "teams": [
+      "National",
+      "International",
+      "Mono Pyro"
+    ]
+  },
+  {
+    "id": "bennett",
+    "name": "Bennett",
+    "rarity": 4,
+    "element": "Pyro",
+    "role": "Buffer/Healer",
+    "tier": "SS",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Aquila Favonia",
+      "Sapwood Blade (F2P)",
+      "Mistplitter"
+    ],
+    "artifacts": [
+      "Noblesse Oblige (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ER / HP%",
+      "goblet": "HP%",
+      "circlet": "Healing/HP%"
+    },
+    "subStats": [
+      "ER",
+      "HP%"
+    ],
+    "teams": [
+      "Universal Support"
+    ]
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming",
+    "rarity": 4,
+    "element": "Pyro",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Claymore",
+    "bestWeapons": [
+      "Serpent Spine",
+      "Rainslasher",
+      "Mailed Flower (F2P)"
+    ],
+    "artifacts": [
+      "Marechaussee Hunter (4pc)",
+      "Crimson Witch (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM / ATK%",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "EM",
+      "ATK%"
+    ],
+    "teams": [
+      "Plunge Vape (Xianyun/Furina)"
+    ]
+  },
+  {
+    "id": "klee",
+    "name": "Klee",
+    "rarity": 5,
+    "element": "Pyro",
+    "role": "Main DPS",
+    "tier": "B",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Lost Prayer",
+      "Widsith",
+      "Dodoco Tales"
+    ],
+    "artifacts": [
+      "Crimson Witch (4pc)",
+      "2pc ATK / 2pc Pyro"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Mono Pyro",
+      "Vape"
+    ]
+  },
+  {
+    "id": "diluc",
+    "name": "Diluc",
+    "rarity": 5,
+    "element": "Pyro",
+    "role": "Main DPS",
+    "tier": "B",
+    "weaponType": "Claymore",
+    "bestWeapons": [
+      "Wolf's Gravestone",
+      "Serpent Spine",
+      "Mailed Flower"
+    ],
+    "artifacts": [
+      "Crimson Witch (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK% / EM",
+      "goblet": "Pyro DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "EM",
+      "ATK%"
+    ],
+    "teams": [
+      "Plunge (Xianyun)",
+      "Vape"
+    ]
+  },
+  {
+    "id": "chevreuse",
+    "name": "Chevreuse",
+    "rarity": 4,
+    "element": "Pyro",
+    "role": "Support",
+    "tier": "S",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Rightful Reward (F2P)",
+      "Favonius Lance",
+      "Black Tassel"
+    ],
+    "artifacts": [
+      "Noblesse Oblige (4pc)",
+      "Song of Days Past (4pc)"
+    ],
+    "mainStats": {
+      "sands": "HP% / ER",
+      "goblet": "HP%",
+      "circlet": "HP% / Healing"
+    },
+    "subStats": [
+      "HP%",
+      "ER",
+      "CRIT (Fav)"
+    ],
+    "teams": [
+      "Overload Specialist (Raiden/Yae/Arlecchino)"
+    ]
+  },
+  {
+    "id": "neuvillette",
+    "name": "Neuvillette",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Main DPS",
+    "tier": "SS",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Tome of the Eternal Flow",
+      "Prototype Amber (F2P)"
+    ],
+    "artifacts": [
+      "Marechaussee Hunter (4pc)"
+    ],
+    "mainStats": {
+      "sands": "HP%",
+      "goblet": "Hydro/HP%",
+      "circlet": "CRIT/HP%"
+    },
+    "subStats": [
+      "HP%",
+      "CRIT",
+      "ER"
+    ],
+    "teams": [
+      "Hypercarry (Furina/Kazuha/Baizhu)"
+    ]
+  },
+  {
+    "id": "furina",
+    "name": "Furina",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Sub-DPS/Buffer",
+    "tier": "SS",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Splendor",
+      "Festering Desire",
+      "Fleuve Cendre (F2P)"
+    ],
+    "artifacts": [
+      "Golden Troupe (4pc)"
+    ],
+    "mainStats": {
+      "sands": "HP%/ER",
+      "goblet": "HP%/Hydro",
+      "circlet": "CRIT/HP%"
+    },
+    "subStats": [
+      "CRIT",
+      "ER",
+      "HP%"
+    ],
+    "teams": [
+      "Universal Buffer"
+    ]
+  },
+  {
+    "id": "yelan",
+    "name": "Yelan",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Sub-DPS",
+    "tier": "SS",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Aqua Simulacra",
+      "Favonius Warbow (F2P)"
+    ],
+    "artifacts": [
+      "Emblem of Severed Fate (4pc)"
+    ],
+    "mainStats": {
+      "sands": "HP%/ER",
+      "goblet": "Hydro",
+      "circlet": "CRIT/HP%"
+    },
+    "subStats": [
+      "CRIT",
+      "HP%",
+      "ER"
+    ],
+    "teams": [
+      "Double Hydro",
+      "Vape Support"
+    ]
+  },
+  {
+    "id": "xingqiu",
+    "name": "Xingqiu",
+    "rarity": 4,
+    "element": "Hydro",
+    "role": "Sub-DPS",
+    "tier": "SS",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Sacrificial Sword",
+      "Favonius Sword"
+    ],
+    "artifacts": [
+      "Emblem of Severed Fate (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%/ER",
+      "goblet": "Hydro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "ER",
+      "CRIT",
+      "ATK%"
+    ],
+    "teams": [
+      "National",
+      "Taser",
+      "Hyperbloom"
+    ]
+  },
+  {
+    "id": "kokomi",
+    "name": "Kokomi",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Healer/Driver",
+    "tier": "S",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Thrilling Tales (F2P)",
+      "Prototype Amber (F2P)"
+    ],
+    "artifacts": [
+      "Ocean-Hued Clam",
+      "Tenacity"
+    ],
+    "mainStats": {
+      "sands": "HP%",
+      "goblet": "HP%/Hydro",
+      "circlet": "Healing"
+    },
+    "subStats": [
+      "HP%",
+      "ER"
+    ],
+    "teams": [
+      "Freeze",
+      "Nilou Bloom"
+    ]
+  },
+  {
+    "id": "nilou",
+    "name": "Nilou",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Bloom Support",
+    "tier": "S",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Key of Khaj-Nisut",
+      "Iron Sting (F2P)",
+      "Dockhand"
+    ],
+    "artifacts": [
+      "2pc HP% / 2pc HP%"
+    ],
+    "mainStats": {
+      "sands": "HP%",
+      "goblet": "HP%",
+      "circlet": "HP%"
+    },
+    "subStats": [
+      "HP%",
+      "EM",
+      "ER"
+    ],
+    "teams": [
+      "Superbloom (Nahida/Kokomi/Dendro)"
+    ]
+  },
+  {
+    "id": "ayato",
+    "name": "Ayato",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Haran Geppaku Futsu",
+      "Jade Cutter",
+      "Amenoma (F2P)"
+    ],
+    "artifacts": [
+      "Echoes of an Offering",
+      "Heart of Depth"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Hydro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "Soup (Bennett/Kazuha/Fischl)",
+      "Hyperbloom"
+    ]
+  },
+  {
+    "id": "childe",
+    "name": "Tartaglia",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Polar Star",
+      "Thundering Pulse",
+      "The Stringless"
+    ],
+    "artifacts": [
+      "Nymph's Dream (4pc)",
+      "Heart of Depth (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Hydro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "International (Xiangling/Bennett/Kazuha)"
+    ]
+  },
+  {
+    "id": "mualani",
+    "name": "Mualani",
+    "rarity": 5,
+    "element": "Hydro",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Surf's Up",
+      "Ring of Yaxche (F2P)"
+    ],
+    "artifacts": [
+      "Obsidian Codex (4pc)"
+    ],
+    "mainStats": {
+      "sands": "HP%",
+      "goblet": "Hydro",
+      "circlet": "CRIT/HP%"
+    },
+    "subStats": [
+      "HP%",
+      "CRIT",
+      "EM"
+    ],
+    "teams": [
+      "Vape (Xiangling/Kazuha)"
+    ]
+  },
+  {
+    "id": "nahida",
+    "name": "Nahida",
+    "rarity": 5,
+    "element": "Dendro",
+    "role": "Sub-DPS/Support",
+    "tier": "SS",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Thousand Floating Dreams",
+      "Magic Guide (F2P)"
+    ],
+    "artifacts": [
+      "Deepwood Memories (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM",
+      "goblet": "EM/Dendro",
+      "circlet": "EM/CRIT"
+    },
+    "subStats": [
+      "EM",
+      "CRIT",
+      "ER"
+    ],
+    "teams": [
+      "Hyperbloom",
+      "Aggravate",
+      "Bloom"
+    ]
+  },
+  {
+    "id": "alhaitham",
+    "name": "Alhaitham",
+    "rarity": 5,
+    "element": "Dendro",
+    "role": "Main DPS",
+    "tier": "SS",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Light of Foliar Incision",
+      "Iron Sting (F2P)"
+    ],
+    "artifacts": [
+      "Gilded Dreams (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM",
+      "goblet": "Dendro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "EM",
+      "ER"
+    ],
+    "teams": [
+      "Quickbloom (Furina/Kuki)",
+      "Spread"
+    ]
+  },
+  {
+    "id": "baizhu",
+    "name": "Baizhu",
+    "rarity": 5,
+    "element": "Dendro",
+    "role": "Healer/Shielder",
+    "tier": "S",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Jadefall's Splendor",
+      "Prototype Amber (F2P)"
+    ],
+    "artifacts": [
+      "Deepwood Memories (4pc)",
+      "Ocean-Hued Clam"
+    ],
+    "mainStats": {
+      "sands": "HP%/ER",
+      "goblet": "HP%",
+      "circlet": "HP%"
+    },
+    "subStats": [
+      "HP%",
+      "ER"
+    ],
+    "teams": [
+      "Cyno Aggravate",
+      "Neuvillette Teams"
+    ]
+  },
+  {
+    "id": "kinich",
+    "name": "Kinich",
+    "rarity": 5,
+    "element": "Dendro",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Claymore",
+    "bestWeapons": [
+      "Fang of the Mountain King",
+      "Earth Shaker (F2P)"
+    ],
+    "artifacts": [
+      "Obsidian Codex (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Dendro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Burning (Emilie)",
+      "Burgeon"
+    ]
+  },
+  {
+    "id": "emilie",
+    "name": "Emilie",
+    "rarity": 5,
+    "element": "Dendro",
+    "role": "Sub-DPS",
+    "tier": "S",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Lumidouce Elegy",
+      "Missive Windspear"
+    ],
+    "artifacts": [
+      "Unfinished Reverie (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Dendro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "Burning (Kinich/Lyney)",
+      "Burnmelt"
+    ]
+  },
+  {
+    "id": "tighnari",
+    "name": "Tighnari",
+    "rarity": 5,
+    "element": "Dendro",
+    "role": "Quickswap DPS",
+    "tier": "A",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Hunter's Path",
+      "Slingshot (F2P)"
+    ],
+    "artifacts": [
+      "Wanderer's Troupe (4pc)",
+      "Gilded Dreams"
+    ],
+    "mainStats": {
+      "sands": "EM/ATK%",
+      "goblet": "Dendro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "EM",
+      "ATK%"
+    ],
+    "teams": [
+      "Spread (Yae Miko/Fischl/Zhongli)"
+    ]
+  },
+  {
+    "id": "yaoyao",
+    "name": "Yaoyao",
+    "rarity": 4,
+    "element": "Dendro",
+    "role": "Healer",
+    "tier": "A",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Favonius Lance",
+      "Black Tassel"
+    ],
+    "artifacts": [
+      "Deepwood Memories (4pc)"
+    ],
+    "mainStats": {
+      "sands": "HP%/ER",
+      "goblet": "HP%",
+      "circlet": "Healing/CRIT"
+    },
+    "subStats": [
+      "HP%",
+      "ER"
+    ],
+    "teams": [
+      "Aggravate",
+      "Nilou Bloom"
+    ]
+  },
+  {
+    "id": "raiden",
+    "name": "Raiden Shogun",
+    "rarity": 5,
+    "element": "Electro",
+    "role": "DPS/Battery",
+    "tier": "SS",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Engulfing Lightning",
+      "The Catch (F2P)"
+    ],
+    "artifacts": [
+      "Emblem of Severed Fate (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ER",
+      "goblet": "Electro/ATK%",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ER",
+      "ATK%"
+    ],
+    "teams": [
+      "Rational",
+      "Hypercarry",
+      "Hyperbloom (EM Build)"
+    ]
+  },
+  {
+    "id": "clorinde",
+    "name": "Clorinde",
+    "rarity": 5,
+    "element": "Electro",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Absolution",
+      "Finale of the Deep (F2P)"
+    ],
+    "artifacts": [
+      "Fragment of Harmonic Whimsy (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Electro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Aggravate (Fischl/Nahida)",
+      "Overload"
+    ]
+  },
+  {
+    "id": "yae",
+    "name": "Yae Miko",
+    "rarity": 5,
+    "element": "Electro",
+    "role": "Sub-DPS",
+    "tier": "S",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Kagura's Verity",
+      "Widsith"
+    ],
+    "artifacts": [
+      "Golden Troupe (4pc)",
+      "Gilded Dreams (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%/EM",
+      "goblet": "Electro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Aggravate (Tighnari)",
+      "Spread"
+    ]
+  },
+  {
+    "id": "kuki",
+    "name": "Kuki Shinobu",
+    "rarity": 4,
+    "element": "Electro",
+    "role": "Healer/Trigger",
+    "tier": "S",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Freedom-Sworn",
+      "Iron Sting (F2P)"
+    ],
+    "artifacts": [
+      "Gilded Dreams (4pc)",
+      "Flower of Paradise Lost"
+    ],
+    "mainStats": {
+      "sands": "EM",
+      "goblet": "EM",
+      "circlet": "EM"
+    },
+    "subStats": [
+      "EM",
+      "HP%"
+    ],
+    "teams": [
+      "Hyperbloom (Essential)"
+    ]
+  },
+  {
+    "id": "fischl",
+    "name": "Fischl",
+    "rarity": 4,
+    "element": "Electro",
+    "role": "Sub-DPS",
+    "tier": "SS",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Polar Star",
+      "Stringless"
+    ],
+    "artifacts": [
+      "Golden Troupe (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Electro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Aggravate",
+      "Taser"
+    ]
+  },
+  {
+    "id": "cyno",
+    "name": "Cyno",
+    "rarity": 5,
+    "element": "Electro",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Staff of the Scarlet Sands",
+      "White Tassel (F2P)"
+    ],
+    "artifacts": [
+      "Gilded Dreams (4pc)",
+      "Thundering Fury (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM",
+      "goblet": "Electro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "EM",
+      "ER"
+    ],
+    "teams": [
+      "Quickbloom (Furina/Baizhu/Nahida)"
+    ]
+  },
+  {
+    "id": "keqing",
+    "name": "Keqing",
+    "rarity": 5,
+    "element": "Electro",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Mistsplitter",
+      "Lion's Roar"
+    ],
+    "artifacts": [
+      "Thundering Fury (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Electro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Aggravate (Fischl/Nahida/Kazuha)"
+    ]
+  },
+  {
+    "id": "sethos",
+    "name": "Sethos",
+    "rarity": 4,
+    "element": "Electro",
+    "role": "Main DPS",
+    "tier": "B",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Hunter's Path",
+      "Slingshot (F2P)"
+    ],
+    "artifacts": [
+      "Wanderer's Troupe (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM",
+      "goblet": "Electro",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "EM",
+      "CRIT",
+      "ER"
+    ],
+    "teams": [
+      "Aggravate"
+    ]
+  },
+  {
+    "id": "kazuha",
+    "name": "Kazuha",
+    "rarity": 5,
+    "element": "Anemo",
+    "role": "Buffer",
+    "tier": "SS",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Freedom-Sworn",
+      "Iron Sting (F2P)",
+      "Favonius"
+    ],
+    "artifacts": [
+      "Viridescent Venerer (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM",
+      "goblet": "EM",
+      "circlet": "EM"
+    },
+    "subStats": [
+      "EM",
+      "ER"
+    ],
+    "teams": [
+      "Universal Support"
+    ]
+  },
+  {
+    "id": "xianyun",
+    "name": "Xianyun",
+    "rarity": 5,
+    "element": "Anemo",
+    "role": "Healer/Plunge",
+    "tier": "S",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Crane's Echoing Call",
+      "Oathsworn Eye"
+    ],
+    "artifacts": [
+      "Song of Days Past (4pc)",
+      "Viridescent Venerer (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%/ER",
+      "goblet": "ATK%",
+      "circlet": "ATK%/Healing"
+    },
+    "subStats": [
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "Plunge (Xiao/Diluc/Gaming)"
+    ]
+  },
+  {
+    "id": "xiao",
+    "name": "Xiao",
+    "rarity": 5,
+    "element": "Anemo",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "PJWS",
+      "Homa",
+      "Missive Windspear"
+    ],
+    "artifacts": [
+      "Vermillion Hereafter (4pc)",
+      "Marechaussee Hunter"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Anemo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "FFXX (Furina/Faruzan/Xianyun)"
+    ]
+  },
+  {
+    "id": "wanderer",
+    "name": "Wanderer",
+    "rarity": 5,
+    "element": "Anemo",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Tulaytullah's Remembrance",
+      "Widsith"
+    ],
+    "artifacts": [
+      "Desert Pavilion Chronicle (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Anemo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "Speed"
+    ],
+    "teams": [
+      "Hyper (Faruzan/Bennett/Zhongli)"
+    ]
+  },
+  {
+    "id": "venti",
+    "name": "Venti",
+    "rarity": 5,
+    "element": "Anemo",
+    "role": "Sub-DPS/CC",
+    "tier": "A",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Elegy for the End",
+      "Stringless"
+    ],
+    "artifacts": [
+      "Viridescent Venerer (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM/ATK%",
+      "goblet": "Anemo/EM",
+      "circlet": "CRIT/EM"
+    },
+    "subStats": [
+      "ER",
+      "EM",
+      "CRIT"
+    ],
+    "teams": [
+      "Morgana (Ganyu)",
+      "Small Mob Content"
+    ]
+  },
+  {
+    "id": "faruzan",
+    "name": "Faruzan",
+    "rarity": 4,
+    "element": "Anemo",
+    "role": "Anemo Buffer",
+    "tier": "S",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Elegy",
+      "Favonius Warbow"
+    ],
+    "artifacts": [
+      "Tenacity (4pc)",
+      "Noblesse"
+    ],
+    "mainStats": {
+      "sands": "ER",
+      "goblet": "Anemo/ATK",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "ER",
+      "CRIT (Fav)"
+    ],
+    "teams": [
+      "Xiao/Wanderer Support"
+    ]
+  },
+  {
+    "id": "jean",
+    "name": "Jean",
+    "rarity": 5,
+    "element": "Anemo",
+    "role": "Healer",
+    "tier": "A",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Favonius Sword",
+      "Amenoma"
+    ],
+    "artifacts": [
+      "Viridescent Venerer (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%/ER",
+      "goblet": "Anemo/ATK%",
+      "circlet": "CRIT/Healing"
+    },
+    "subStats": [
+      "ER",
+      "ATK%",
+      "CRIT"
+    ],
+    "teams": [
+      "Furina Teams",
+      "Sunfire"
+    ]
+  },
+  {
+    "id": "sucrose",
+    "name": "Sucrose",
+    "rarity": 4,
+    "element": "Anemo",
+    "role": "Buffer/Driver",
+    "tier": "A",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Sacrificial Fragments"
+    ],
+    "artifacts": [
+      "Viridescent Venerer (4pc)"
+    ],
+    "mainStats": {
+      "sands": "EM",
+      "goblet": "EM",
+      "circlet": "EM"
+    },
+    "subStats": [
+      "EM",
+      "ER"
+    ],
+    "teams": [
+      "National",
+      "Taser"
+    ]
+  },
+  {
+    "id": "wriothesley",
+    "name": "Wriothesley",
+    "rarity": 5,
+    "element": "Cryo",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Cashflow Supervision",
+      "Flowing Purity (F2P)"
+    ],
+    "artifacts": [
+      "Marechaussee Hunter (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Cryo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Melt (Xiangling)",
+      "Burnmelt (Emilie)"
+    ]
+  },
+  {
+    "id": "ayaka",
+    "name": "Ayaka",
+    "rarity": 5,
+    "element": "Cryo",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Mistsplitter",
+      "Amenoma (F2P)"
+    ],
+    "artifacts": [
+      "Blizzard Strayer (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Cryo",
+      "circlet": "CRIT DMG"
+    },
+    "subStats": [
+      "CRIT DMG",
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "Freeze (Shenhe/Kazuha/Kokomi)"
+    ]
+  },
+  {
+    "id": "ganyu",
+    "name": "Ganyu",
+    "rarity": 5,
+    "element": "Cryo",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Bow",
+    "bestWeapons": [
+      "Amos Bow",
+      "Hamayumi (F2P)"
+    ],
+    "artifacts": [
+      "Wanderer's Troupe (Melt)",
+      "Blizzard Strayer (Freeze)"
+    ],
+    "mainStats": {
+      "sands": "ATK%/EM",
+      "goblet": "Cryo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "EM"
+    ],
+    "teams": [
+      "Melt",
+      "Freeze"
+    ]
+  },
+  {
+    "id": "shenhe",
+    "name": "Shenhe",
+    "rarity": 5,
+    "element": "Cryo",
+    "role": "Cryo Buffer",
+    "tier": "S",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Calamity Queller",
+      "Favonius Lance"
+    ],
+    "artifacts": [
+      "Noblesse Oblige",
+      "2pc ATK / 2pc ATK"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "ATK%",
+      "circlet": "ATK%"
+    },
+    "subStats": [
+      "ER",
+      "ATK%",
+      "CRIT (Fav)"
+    ],
+    "teams": [
+      "Ayaka/Wrio Support"
+    ]
+  },
+  {
+    "id": "charlotte",
+    "name": "Charlotte",
+    "rarity": 4,
+    "element": "Cryo",
+    "role": "Healer",
+    "tier": "A",
+    "weaponType": "Catalyst",
+    "bestWeapons": [
+      "Favonius Codex"
+    ],
+    "artifacts": [
+      "Noblesse Oblige",
+      "Tenacity"
+    ],
+    "mainStats": {
+      "sands": "ER",
+      "goblet": "ATK%",
+      "circlet": "Healing/CRIT"
+    },
+    "subStats": [
+      "ER",
+      "ATK%"
+    ],
+    "teams": [
+      "Furina Freeze Teams"
+    ]
+  },
+  {
+    "id": "eula",
+    "name": "Eula",
+    "rarity": 5,
+    "element": "Cryo",
+    "role": "Physical DPS",
+    "tier": "B",
+    "weaponType": "Claymore",
+    "bestWeapons": [
+      "Song of Broken Pines",
+      "Snow-Tombed Starsilver"
+    ],
+    "artifacts": [
+      "Pale Flame (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Phys DMG",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "Superconduct (Raiden/Rosaria/Bennett)"
+    ]
+  },
+  {
+    "id": "navia",
+    "name": "Navia",
+    "rarity": 5,
+    "element": "Geo",
+    "role": "Main DPS",
+    "tier": "S",
+    "weaponType": "Claymore",
+    "bestWeapons": [
+      "Verdict",
+      "Serpent Spine",
+      "Mega Magic Sword (F2P)"
+    ],
+    "artifacts": [
+      "Nighttime Whispers (4pc)"
+    ],
+    "mainStats": {
+      "sands": "ATK%",
+      "goblet": "Geo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "ATK%",
+      "ER"
+    ],
+    "teams": [
+      "Double Geo (Zhongli/Bennett/Xiangling)"
+    ]
+  },
+  {
+    "id": "zhongli",
+    "name": "Zhongli",
+    "rarity": 5,
+    "element": "Geo",
+    "role": "Shielder",
+    "tier": "SS",
+    "weaponType": "Polearm",
+    "bestWeapons": [
+      "Black Tassel (F2P)",
+      "Favonius Lance"
+    ],
+    "artifacts": [
+      "Tenacity of the Millelith (4pc)"
+    ],
+    "mainStats": {
+      "sands": "HP%",
+      "goblet": "HP%",
+      "circlet": "HP%"
+    },
+    "subStats": [
+      "HP%",
+      "CRIT (Fav)"
+    ],
+    "teams": [
+      "Universal Shielder"
+    ]
+  },
+  {
+    "id": "chiori",
+    "name": "Chiori",
+    "rarity": 5,
+    "element": "Geo",
+    "role": "Sub-DPS",
+    "tier": "S",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Uraku Misugiri",
+      "Harbinger of Dawn (F2P)"
+    ],
+    "artifacts": [
+      "Golden Troupe (4pc)",
+      "Husk of Opulent Dreams"
+    ],
+    "mainStats": {
+      "sands": "DEF%",
+      "goblet": "Geo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "DEF%",
+      "ATK%"
+    ],
+    "teams": [
+      "Geo Teams (Itto/Navia)"
+    ]
+  },
+  {
+    "id": "itto",
+    "name": "Itto",
+    "rarity": 5,
+    "element": "Geo",
+    "role": "Main DPS",
+    "tier": "A",
+    "weaponType": "Claymore",
+    "bestWeapons": [
+      "Redhorn Stonethresher",
+      "Whiteblind (F2P)"
+    ],
+    "artifacts": [
+      "Husk of Opulent Dreams (4pc)"
+    ],
+    "mainStats": {
+      "sands": "DEF%",
+      "goblet": "Geo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "CRIT",
+      "DEF%",
+      "ER"
+    ],
+    "teams": [
+      "Mono Geo (Gorou/Albedo/Zhongli)"
+    ]
+  },
+  {
+    "id": "albedo",
+    "name": "Albedo",
+    "rarity": 5,
+    "element": "Geo",
+    "role": "Sub-DPS",
+    "tier": "A",
+    "weaponType": "Sword",
+    "bestWeapons": [
+      "Cinnabar Spindle",
+      "Harbinger of Dawn"
+    ],
+    "artifacts": [
+      "Husk of Opulent Dreams (4pc)",
+      "Golden Troupe"
+    ],
+    "mainStats": {
+      "sands": "DEF%",
+      "goblet": "Geo",
+      "circlet": "CRIT"
+    },
+    "subStats": [
+      "DEF%",
+      "CRIT"
+    ],
+    "teams": [
+      "Mono Geo",
+      "Hu Tao Double Geo"
+    ]
+  }
+]

@@ -16,6 +16,11 @@ from __future__ import annotations
 
 from langchain_openai import ChatOpenAI
 
+from pathlib import Path
+
+WISH_SKILL = str((Path(__file__).parent.parent / "skills/wish_planner").absolute())
+BUILD_SKILL = str((Path(__file__).parent.parent / "skills/character_builder").absolute())
+
 
 def build_specialists(worker: ChatOpenAI, tools: list | None = None) -> list[dict]:
     """Return **at least two** specialist subagent definitions.
@@ -46,34 +51,38 @@ def build_specialists(worker: ChatOpenAI, tools: list | None = None) -> list[dic
         from Deep Agents Task 12's ``specialist(name, desc, expertise)`` helper,
         then write prompts in your own words.
     """
-    teacher = {
-        "name": "Genshin Teacher",
-        "description": "Subagent to "
-    }
     wisher = {
-        "name": "Wish Planner",
+        "name": "wish_planner",
         "description": "Subagent to create wishing plans.",
         "system_prompt": (
             "You are an expert on character team synergies and as such know how to "
-            "plan for wish pulls. You should also know which constellations, signature "
-            "weapons, and support characters would strengthen characters the most. "
+            "plan for wish pulls, including constellations, signature weapons, and "
+            "support characters."
+            "You must be used to do any wish planning, including wishing for any characters "
+            "for the purposes of making synergystic teams. "
+            "Use the `search_guide` tool in case you need to look up a character's synergistic teams. "
             "Remember that you should respect the user's favorite characters and aim to "
             "improve them over blindly chasing meta."
         ),
         "model": worker,
         "tools": tools,
+        "skills": ["/skills/wish_planner"]
     }
     builder = {
-        "name": "Character Builder",
+        "name": "character_builder",
         "description": "Subagent to research and create build guides.",
         "system_prompt": (
-            "You are an expert on how to build Genshin characters - you know what "
-            "leveling materials a character needs, as well as which bosses/domains "
-            "to farm them from. Make sure to prioritize building the user's favorite "
-            "characters, then any supports to make their favorites good."
+            "You are an expert on how to build Genshin characters. "
+            "You must be used to determine anything relating to character building, such as "
+            "character levels and ascencions, weapons, talents, artifacts, or even just how "
+            "to improve a character or characters in general. "
+            "If you need to look up which artifacts to prioritize, use the `search_guide` tool. "
+            "Make sure to prioritize building the user's favorite characters, "
+            "then any supports to make their favorites good."
         ),
         "model": worker,
         "tools": tools,
+        "skills": ["/skills/character_builder"]
     }
     return [wisher, builder]
     # exercise_specialist = {
