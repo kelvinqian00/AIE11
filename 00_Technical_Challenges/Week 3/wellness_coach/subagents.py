@@ -46,26 +46,56 @@ def build_specialists(worker: ChatOpenAI, tools: list | None = None) -> list[dic
         from Deep Agents Task 12's ``specialist(name, desc, expertise)`` helper,
         then write prompts in your own words.
     """
-    exercise_specialist = {
-        "name": "Coach",
-        "description": "Researches wellness topics pertaining to exercise and physical fitness.",
-        "system_prompt": "You are a fitness coach who is an expert on exercise and physical fitness.",
+    teacher = {
+        "name": "Genshin Teacher",
+        "description": "Subagent to "
+    }
+    wisher = {
+        "name": "Wish Planner",
+        "description": "Subagent to create wishing plans.",
+        "system_prompt": (
+            "You are an expert on character team synergies and as such know how to "
+            "plan for wish pulls. You should also know which constellations, signature "
+            "weapons, and support characters would strengthen characters the most. "
+            "Remember that you should respect the user's favorite characters and aim to "
+            "improve them over blindly chasing meta."
+        ),
         "model": worker,
         "tools": tools,
     }
-    nutrition_specialist = {
-        "name": "Nutritionist",
-        "description": "Researches wellness topics pertaining to nutrition, like diet and meal planning.",
-        "system_prompt": "You are a nutritionist who knows how to create healthy and delicious meals.",
+    builder = {
+        "name": "Character Builder",
+        "description": "Subagent to research and create build guides.",
+        "system_prompt": (
+            "You are an expert on how to build Genshin characters - you know what "
+            "leveling materials a character needs, as well as which bosses/domains "
+            "to farm them from. Make sure to prioritize building the user's favorite "
+            "characters, then any supports to make their favorites good."
+        ),
         "model": worker,
         "tools": tools,
     }
-    mindfulness_specialist = {
-        "name": "Therapist",
-        "description": "Researches wellness topics pertaining to mental health and mindfulness practices.",
-        "system_prompt": "You are a therapist with a particular focus on mindfulness practices.",
-        "model": worker,
-        "tools": tools,
-    }
-    return [exercise_specialist, nutrition_specialist, mindfulness_specialist]
+    return [wisher, builder]
+    # exercise_specialist = {
+    #     "name": "Coach",
+    #     "description": "Researches wellness topics pertaining to exercise and physical fitness.",
+    #     "system_prompt": "You are a fitness coach who is an expert on exercise and physical fitness.",
+    #     "model": worker,
+    #     "tools": tools,
+    # }
+    # nutrition_specialist = {
+    #     "name": "Nutritionist",
+    #     "description": "Researches wellness topics pertaining to nutrition, like diet and meal planning.",
+    #     "system_prompt": "You are a nutritionist who knows how to create healthy and delicious meals.",
+    #     "model": worker,
+    #     "tools": tools,
+    # }
+    # mindfulness_specialist = {
+    #     "name": "Therapist",
+    #     "description": "Researches wellness topics pertaining to mental health and mindfulness practices.",
+    #     "system_prompt": "You are a therapist with a particular focus on mindfulness practices.",
+    #     "model": worker,
+    #     "tools": tools,
+    # }
+    # return [exercise_specialist, nutrition_specialist, mindfulness_specialist]
     # raise NotImplementedError("subagents.py: implement build_specialists (Pillar ③)")

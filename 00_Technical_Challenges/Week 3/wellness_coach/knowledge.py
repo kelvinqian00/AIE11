@@ -31,9 +31,9 @@ def make_guide_tool(data_dir: str | Path = "data"):
     found" string so the coach can decide to decline or search the web instead.
     """
     data_path = Path(data_dir)
-    txts = sorted(data_path.glob("*.txt"))
+    txts = sorted(data_path.glob("*.md"))
     if not txts:
-        raise FileNotFoundError(f"No .txt corpus found in {data_path.absolute()}")
+        raise FileNotFoundError(f"No .md corpus found in {data_path.absolute()}")
     paragraphs = _load_paragraphs(txts[0])
 
     @tool

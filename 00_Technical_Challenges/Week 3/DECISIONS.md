@@ -7,6 +7,37 @@ decisions you made across the whole bootcamp.
 
 ## Harness, week 3
 
+To keep with the Genshin Impact theme of my assignments, I decided to change the wellness coach into a Genshin Impact coach, to help both new and veteran players. I copied a new player tutorial from Keqingmains ([link](https://keqingmains.com/misc/newbie-guide/)) to replace `HealthWellnessGuide.txt`.
+
+**Note:** The new player tutorial from Keqingmains ([link](https://keqingmains.com/misc/newbie-guide/)) that I used to replace `HealthWellnessGuide.txt` is _not_ licensed under Creative Commons, so to remain on the legal safe side I did not commit the tutorial text to the public repo.
+
+I tested two different scenarios: A completely new player (Sam) and a returning veteran player (Vanessa).
+
+### New Player: Sam
+
+| Pillar | Interaction | ✅/❌ | Notes |
+| --- | --- | --- | --- |
+| Planning | Start 30-day challenge: "I just started the game!" |❌ | The 30 day challenge is good enough just to learn game mechanics, but a more realistic version would explicitly track the story, particularly the Mondstadt Archon Quests. More concerning is that the **coordinator agent got stuck** trying to revise the plan to make it perfect, which made me force-quit the agent. For this reason, **all subsequent runs were made using Terra** as the coordinator model. |
+| Memory | Try to restart after the agent crashed due to running out of API credits. | ❌ | Unsurprisingly, the agent had no recollection of Sam nor his progress. |
+| Memory | Adapt to updates: "I got Noelle and Xingqiu on the Beginner's Wish." | ✅ | Recorded that perfectly (as evidenced by it being correctly retrieved in the Week 1 summary). |
+| Memory | Count days: "How many days have it been since I started?" | ❌ | Failed to count the days successfully (it should have been at least 11, but it only counted 8). |
+| Delegation | Incorrect delegation: "I got stuck in the Trails of Tianqiu quest." | ❌ | The agent was good in that it wrote a rescue plan file, but bad because it called the Character Builder subagent to do so. It would have been OK if it specifically helped with building Sam's characters for the fight, but it was tasked with being a "general combat specialist." (The coordinator also couldn't remember the details of the quest enemies, but at least it warned the user on that front.) |
+| Delegation | Character build agent: "My characters are too underleveled." | ✅ | Delegated to the Character Builder subagent and retrieved a plausible sounding strategy. (I'm not sure if that strategy is actually viable but testing that is out of scope.) |
+| Delegation | Which characters to get: "Should I get a free Xiangling or wish on the current banner to beat Trails of Tianqiu?" | ✅ | Delegated to the Wisher subagent and followed the wishing-guide skill to give the right recommendation. |
+| Context Management | Week 1 check-in | ✅ | Decent enough summary that was written to a file and contained the most important facts of the runthrough. |
+| Context Management | Observing the Context Extraction Assistant in the LangSmith traces | ❌ | It appears to run a lot (at least once, often a few times per chat), and the output doesn't seem to summarize that effectively IMO. |
+
+### Returning Player: Vanessa
+
+| Pillar | Interaction | ✅/⚠️/❌ | Notes |
+| --- | --- | --- | --- |
+| Planning | Start 30-day challenge: "I'm returning and my favorite characters are Raiden and Yelan, but I'm worried they're falling off, and I'm worried I'll need to wish because I'm F2P." | ⚠️ | It wrote a decent enough plan; however, it never called the Character Builder subagent to perform the character building. |
+| Memory | `/new` then continue with where we left off. | ⚠️ | Surprisingly, recalled most of Vanessa's preferences, but her interest in Navia was not recorded as that was the last thing mentioned in the conversation. |
+| Memory | Adapt to feedback: "I tried the Spiral Abyss and Raiden really is weak." | ✅ | Refrained from giving into powercreep and wishing just for meta, and instead wrote a diagnostic guide. |
+| Delegation | Character build agent: "How to fix my failing Spiral Abyss teams." | ✅ | Delegated to the Character Builder Agent and gave sound advice within the constraints. |
+| Delegation | Which characters to get: "Should I get Navia because I saw a cool cosplay, even if it means retiring from the Spiral Abyss for a while?" | ❌ | Gave a reasonable response telling Vanessa to save her primos, but never called the Wisher subagent. |
+| Context Management | General summary | ✅ | The summary included all relevant details. |
+
 **What I changed**
 
 > One sentence. Your Step 4 augmentation (durable store, a tool/web-call budget,

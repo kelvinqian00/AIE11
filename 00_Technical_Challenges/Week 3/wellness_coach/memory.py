@@ -80,8 +80,8 @@ def make_memory_tools(store: InMemoryStore, user_id: str) -> list:
     @tool
     def remember_preference(preference: str) -> str:
         """
-        Tool to save one durable fact about the user (e.g. a goal, constraint,
-        injury, allergy, or preference) under this user's namespace. Returns a
+        Tool to save one durable fact about the user (e.g. the user's current
+        characters and AR) under this user's namespace. Returns a
         confirmation string.
 
         Args:
