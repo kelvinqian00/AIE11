@@ -61,17 +61,17 @@ The skeleton is provided (the CLI, the models, the sandboxed workspace, a local-
 
 ### 🚢 Ship - the graded stuff, all from the steps below
 
-- [ ] **All five stubs filled in**, so `python -m wellness_coach` runs rather than exiting with "a pillar is still unimplemented"
-- [ ] **All four pillars working**: it **plans** (`write_todos`), **delegates** to **at least two** specialists, **offloads** work to files in `workspace/`, and **remembers** you across a `/new` conversation
-- [ ] **The 30-day challenge runs end to end** - a plan generated, a daily check-in logged, one recommendation adapted from feedback, a weekly summary saved (see the scenario below)
-- [ ] **One augmentation**, with the same test interactions re-run and before/after recorded
-- [ ] **A diagram** of your harness - the four pillars and how a request flows through them. Hand drawn and photographed is fine, [mermaid](https://mermaid.ai) is better
-- [ ] **`DECISIONS.md`**: your augmentation, plus the spawn-vs-route call
-- [ ] It runs **from a clean terminal**, not just your kernel
+- [x] **All five stubs filled in**, so `python -m wellness_coach` runs rather than exiting with "a pillar is still unimplemented"
+- [x] **All four pillars working**: it **plans** (`write_todos`), **delegates** to **at least two** specialists, **offloads** work to files in `workspace/`, and **remembers** you across a `/new` conversation
+- [x] **The 30-day challenge runs end to end** - a plan generated, a daily check-in logged, one recommendation adapted from feedback, a weekly summary saved (see the scenario below)
+- [x] **One augmentation**, with the same test interactions re-run and before/after recorded
+- [x] **A diagram** of your harness - the four pillars and how a request flows through them. Hand drawn and photographed is fine, [mermaid](https://mermaid.ai) is better
+- [x] **`DECISIONS.md`**: your augmentation, plus the spawn-vs-route call
+- [x] It runs **from a clean terminal**, not just your kernel
 
 ### 🚀 Share
 
-- [ ] **A Loom (≤ 5 min)**: your coach planning the challenge, a `/new` conversation proving it remembers you, and your before/after
+- [x] **A Loom (≤ 5 min)**: your coach planning the challenge, a `/new` conversation proving it remembers you, and your before/after
 - [ ] **One real person asked it to coach them through three turns**, and what they said, in their words
 - [ ] Your repo link posted in the [Submissions channel on Maven](https://maven.com/aimakerspace/ai-eng-bootcamp/11/channel?channelId=3d6221c7-1be6-47fe-b152-c59e3e4b1401)
 - [ ] A social post tagging **@AIMakerspace** with three lessons learned

@@ -33,7 +33,7 @@ I tested two different scenarios: A completely new player (Sam) and a returning 
 | Memory | `/new` then continue with where we left off. | ⚠️ | Surprisingly, recalled most of Vanessa's preferences, but her interest in Navia was not recorded as that was the last thing mentioned in the conversation. |
 | Memory | Adapt to feedback: "I tried the Spiral Abyss and Raiden really is weak." | ✅ | Refrained from giving into powercreep and wishing just for meta, and instead wrote a diagnostic guide. |
 | Delegation | Character build agent: "How to fix my failing Spiral Abyss teams." | ✅ | Delegated to the Character Builder Agent and gave sound advice within the constraints. |
-| Delegation | Which characters to get: "Should I get Navia because I saw a cool cosplay, even if it means retiring from the Spiral Abyss for a while?" | ❌ | Gave a reasonable response telling Vanessa to save her primos, but never called the Wisher subagent. |
+| Delegation | Which characters to get: "Should I get Navia because I saw a cool cosplay, even if it means retiring from the Spiral Abyss for a while?" | ✅ | Gave a reasonable response telling Vanessa to save her primos, and called the Wisher subagent to do so. |
 | Context Management | General summary | ✅ | The summary included all relevant details. |
 
 **What I changed**
@@ -53,6 +53,8 @@ As for the corpus, I initially had a regular text-base corpus (specifically [thi
 **What would change my mind**
 
 I would undo it if after additional testing, we saw that the increased frequency of subagent delegation was just a mirage and that there was effectively no change. I would also consider changing it if it makes the coordinator worse (and I did notice that it stopped writing plan documents as often).
+
+**Update:** In the Loom video, we see an example of that happening: the Character Builder subagent is _still_ being used as a general-purpose subagent. As such, we may need to consider alternate strategies (such as routing; see below) to ensure that subagents are used only when they are supposed to.
 
 ---
 
