@@ -19,6 +19,8 @@ from typing import Callable
 
 import numpy as np
 
+from sentence_transformers import CrossEncoder
+
 from .corpus import Document
 
 # A retriever is just this: give it a query and a k, get back ranked documents.
@@ -68,7 +70,7 @@ def load_reranker(model_name: str = "BAAI/bge-reranker-v2-m3"):
     ``sentence_transformers.CrossEncoder`` whose ``.predict([[query, doc], ...])``
     gives a relevance score per pair.
     """
-    from sentence_transformers import CrossEncoder
+    # from sentence_transformers import CrossEncoder
 
     return CrossEncoder(model_name)
 
@@ -94,7 +96,22 @@ def build_bm25_retriever(corpus: list[Document]) -> Retriever:
         way you tokenize the query (lowercase word split is fine). ``get_scores``
         returns a score per chunk; take the top k. This is Session 8 Task 2.
     """
-    raise NotImplementedError("retrievers.py: implement build_bm25_retriever (Task 2)")
+    from rank_bm25 import BM25Okapi
+
+    tokenized_corpus = [doc.text.split() for doc in corpus]
+    bm25 = BM25Okapi(tokenized_corpus)
+
+    def retrieve(query, k):
+        scores = bm25.get_scores(query.split())
+        chunks_with_scores = zip(corpus, scores)
+        sorted_chunks = sorted(chunks_with_scores, key=lambda tup: tup[1], reverse=True)
+        return [
+            RetrievedDocument(chunk.id, chunk.text, score, chunk.source)
+            for (chunk, score) in sorted_chunks[:k]
+        ]
+
+    return retrieve
+    # raise NotImplementedError("retrievers.py: implement build_bm25_retriever (Task 2)")
 
 
 def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -> Retriever:
@@ -118,10 +135,29 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
         add ``1 / (rrf_k + rank)`` (rank starting at 1) across the lists it
         appears in; sort by the summed weight and keep the top k. This is Task 3.
     """
-    raise NotImplementedError("retrievers.py: implement build_hybrid_retriever (Task 3)")
+    def retrieve(query, k):
+        candidate_k = k * 2
+        dense_docs = dense(query, candidate_k)
+        bm25_docs = bm25(query, candidate_k)
+
+        id_to_scores, id_to_docs = {}, {}
+        for rank, doc in enumerate(dense_docs, start=1):
+            id_to_scores[doc.id] = 1.0 / (rrf_k + rank)
+            id_to_docs[doc.id] = doc
+        for rank, doc in enumerate(bm25_docs, start=1):
+            id_to_scores[doc.id] = id_to_scores.get(doc.id, 0.0) + 1.0 / (rrf_k + rank)
+            id_to_docs[doc.id] = doc
+        ranked_ids = sorted(id_to_scores, key=lambda doc_id: id_to_scores[doc_id], reverse=True)
+        return [
+            RetrievedDocument(id, id_to_docs[id].text, id_to_docs[id].score, id_to_docs[id].source)
+            for id in ranked_ids[:k]
+        ]
+    
+    return retrieve
+    # raise NotImplementedError("retrievers.py: implement build_hybrid_retriever (Task 3)")
 
 
-def build_rerank_retriever(base: Retriever, reranker, candidate_k: int = 20) -> Retriever:
+def build_rerank_retriever(base: Retriever, reranker: CrossEncoder, candidate_k: int = 20) -> Retriever:
     """Retrieve a wide pool, then re-score it with a cross-encoder.  Task 4.
 
     Fusion ranks each candidate on its own, so it mis-orders near-duplicates (the
@@ -144,4 +180,14 @@ def build_rerank_retriever(base: Retriever, reranker, candidate_k: int = 20) -> 
         per candidate; ``numpy.argsort(-scores)[:k]`` gives the winners. The
         reranker is stage two - never run it over the whole corpus. This is Task 4.
     """
-    raise NotImplementedError("retrievers.py: implement build_rerank_retriever (Task 4)")
+    def retrieve(query, k):
+        base_docs = base(query, candidate_k)
+        scores = reranker.predict([[query, doc.text] for doc in base_docs])
+        ranks = np.argsort(-np.asarray(scores))
+        return [
+            RetrievedDocument(base_docs[rank].id, base_docs[rank].text, scores[rank], base_docs[rank].source)
+            for rank in ranks[:k]
+        ]
+
+    return retrieve
+    # raise NotImplementedError("retrievers.py: implement build_rerank_retriever (Task 4)")

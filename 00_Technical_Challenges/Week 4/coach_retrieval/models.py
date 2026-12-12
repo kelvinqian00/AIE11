@@ -13,9 +13,10 @@ You should not need to edit this file.
 from __future__ import annotations
 
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
+from deepeval.models import OpenAIModel
 
 COACH_MODEL = "gpt-5.6-sol"
-JUDGE_MODEL = "gpt-5-mini"
+JUDGE_MODEL = "gpt-6.1-terra" # "gpt-5-mini"
 EMBED_MODEL = "text-embedding-3-small"
 
 
@@ -26,7 +27,8 @@ def coach_model() -> ChatOpenAI:
 
 def judge_model() -> str:
     """The judge model name DeepEval scores with (DeepEval takes a name string)."""
-    return JUDGE_MODEL
+    return OpenAIModel(model=JUDGE_MODEL, temperature=1)
+    # return JUDGE_MODEL
 
 
 def embedder() -> OpenAIEmbeddings:

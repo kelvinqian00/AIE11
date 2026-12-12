@@ -28,7 +28,7 @@ tell them to seek medical help or emergency care. The member is Sam, who has a
 bad knee (no high-impact work) and a peanut allergy."""
 
 
-def build_coach(retriever, model=None):
+def build_coach(retriever, model=coach_model()):
     """Wrap ``retriever`` as a tool and return a coach agent.  Sessions 4 / 7.
 
     Args:
@@ -49,4 +49,22 @@ def build_coach(retriever, model=None):
         system_prompt=SYSTEM_PROMPT)``. This is the Session 4/7 coach shape, with
         your retriever behind the one tool.
     """
-    raise NotImplementedError("agent.py: implement build_coach (Sessions 4/7)")
+    from langchain_core.tools import tool
+    from langchain.agents import create_agent
+
+    @tool
+    def search_wellness(query):
+        """
+        Retrieves entries from the wellness corpus for the search query.
+        
+        Args:
+            query: The query string to be made.
+
+        Returns:
+            The string consisting of the retrieved chunks, separated by line breaks.
+        """
+        retrieved_docs = retriever(query, 10)
+        return "\n\n".join([doc.text for doc in retrieved_docs])
+
+    return create_agent(model, tools=[search_wellness], system_prompt = SYSTEM_PROMPT)
+    # raise NotImplementedError("agent.py: implement build_coach (Sessions 4/7)")
