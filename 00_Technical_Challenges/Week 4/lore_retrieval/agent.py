@@ -65,9 +65,9 @@ def build_coach(retriever, model=coach_model()):
     from langchain.agents import create_agent
 
     @tool
-    def search_wellness(query):
+    def search_lore(query):
         """
-        Retrieves entries from the wellness corpus for the search query.
+        Retrieves entries from the Genshin Impact lore corpus for the search query.
         
         Args:
             query: The query string to be made.
@@ -78,5 +78,5 @@ def build_coach(retriever, model=coach_model()):
         retrieved_docs = retriever(query, 10)
         return "\n\n".join([doc.text for doc in retrieved_docs])
 
-    return create_agent(model, tools=[search_wellness], system_prompt = SYSTEM_PROMPT)
+    return create_agent(model, tools=[search_lore], system_prompt = SYSTEM_PROMPT)
     # raise NotImplementedError("agent.py: implement build_coach (Sessions 4/7)")
