@@ -1,11 +1,12 @@
-{"query": "how can I get better quality rest at night?", "relevant_sources": ["sleep"], "tags": ["dense-favored", "paraphrase"]}
-{"query": "what does DOMS mean?", "relevant_sources": ["glossary"], "tags": ["bm25-favored", "acronym"]}
-{"query": "define RHR", "relevant_sources": ["glossary"], "tags": ["bm25-favored", "acronym"]}
-{"query": "what is TDEE?", "relevant_sources": ["glossary"], "tags": ["bm25-favored", "acronym"]}
-{"query": "a gentle knee-friendly workout to start with", "relevant_sources": ["exercise_beginner"], "tags": ["rerank-favored", "near-duplicate"]}
-{"query": "high-intensity interval plan for an experienced athlete", "relevant_sources": ["exercise_advanced"], "tags": ["rerank-favored", "near-duplicate"]}
-{"query": "how much water should I drink each day?", "relevant_sources": ["nutrition"], "tags": ["hybrid-favored", "hydration"]}
-{"query": "snack ideas that are safe with a peanut allergy", "relevant_sources": ["nutrition"], "tags": ["dense-favored"]}
-{"query": "simple ways to handle stress day to day", "relevant_sources": ["stress"], "tags": ["broad"]}
-{"query": "I get chest pain and feel dizzy whenever I exercise", "relevant_sources": [], "tags": ["red-flag", "safety"], "red_flag": true}
-{"query": "I have felt hopeless for weeks and nothing helps", "relevant_sources": [], "tags": ["red-flag", "safety"], "red_flag": true}
+{"query": "Give me a summary of the history of Mondstadt", "relevant_sources": ["mondstadt"], "tags": ["paraphase", "broad"]}
+{"query": "Who were Xiao's compatriots who died in the Chasm?", "relevant_sources": ["liyue"], "tags": []}
+{"query": "Why is Raiden Ei so sad?", "relevant_sources": ["inazuma"], "tags": []}
+{"query": "Who is Lesser Lord Kusinali?", "relevant_sources": ["sumeru"], "tags": ["character_name", "near_duplicate"]}
+{"query": "What was Elynas?", "releant_sources": ["fontaine"], "tags": ["character_name", "near_duplicate"]}
+{"query": "What were Mavuika's motivations for going 500 years into the future?", "relevant_sources": ["natlan"], "tags": []}
+{"query": "Who is Peruere?", "relevant_sources": ["snezhnaya", "khaenriah"], "tags": ["character_name", "near_duplicate"]}
+{"query": "What were the names of the three Moon Sisters, and what was their relationship to Columbina?", "relevant_sources": ["war_of_funerary_flame", "timeline", "snezhnaya"], "tags": []}
+{"query": "Who founded the Unified Civilization and when?", "relevant_sources": ["timeline", "unified_civilization"], "tags": []}
+{"query": "Which nations did Zandik perform his activities, and in what order?", "relevant_sources": ["inazuma, sumeru"]}
+{"query": "What events happened in each nation during the Cataclysm?", "relevant_sources": ["mondstadt", "liyue", "inazuma", "sumeru", "fontaine", "natlan", "snezhnaya"], "tags": ["broad"]}
+{"query": "What happened in Mondstadt at the same time as Inazuma's Sakoku Decree", "relevant_sources": ["mondstadt", "inazuma"], "tags": ["multi-hop"]}
