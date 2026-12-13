@@ -97,12 +97,14 @@ def build_bm25_retriever(corpus: list[Document]) -> Retriever:
         returns a score per chunk; take the top k. This is Session 8 Task 2.
     """
     from rank_bm25 import BM25Okapi
+    import re
 
-    tokenized_corpus = [doc.text.split() for doc in corpus]
+    token_pattern = re.compile(r"[A-Za-z0-9]+")
+    tokenized_corpus = [token_pattern.findall(doc.text) for doc in corpus]
     bm25 = BM25Okapi(tokenized_corpus)
 
     def retrieve(query, k):
-        scores = bm25.get_scores(query.split())
+        scores = bm25.get_scores(token_pattern.findall(query))
         chunks_with_scores = zip(corpus, scores)
         sorted_chunks = sorted(chunks_with_scores, key=lambda tup: tup[1], reverse=True)
         return [
