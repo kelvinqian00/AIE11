@@ -90,7 +90,7 @@ def main() -> None:
 
     p_ask = sub.add_parser("ask", help="answer a question through the coach")
     p_ask.add_argument("message")
-    p_ask.add_argument("--retriever", choices=RETRIEVER_NAMES, default="rerank")
+    p_ask.add_argument("--retriever", choices=RETRIEVER_NAMES, default="hybrid")
     p_ask.set_defaults(func=cmd_ask)
 
     p_eval = sub.add_parser("eval", help="score one retriever on the eval set")
